@@ -13,7 +13,6 @@ Before you can hard reset a transmitter using xDrip, you need to establish conne
 If there is no connectivity, check xDrip settings and compare to the recommended settings in order to resolve the problem before proceeding.  You should also disable the Dexcom app as you cannot link to the same transmitter at the same time with both xDrip and the Dexcom app.
 
 Tap on the treatment (syringe) symbol on the main screen. 
-
-![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/Screenshot_20210321-122522.png)
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/2.png)
 
 This opens a form mainly showing a numeric pad. At the bottom right corner, long press on the microphone symbol. A keyboard will appear. Type "Hard Reset Transmitter". You will see a message confirming the attempt will be made.
