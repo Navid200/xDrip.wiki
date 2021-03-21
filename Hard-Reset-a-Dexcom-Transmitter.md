@@ -17,8 +17,7 @@ Tap on the treatment (syringe) symbol on the main screen.
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/2.png)
 
 
-This opens a form mainly showing a numeric pad. At the bottom right corner, long press on the microphone symbol.
-
+This opens a form mainly showing a numeric pad. At the bottom right corner, long press on the microphone symbol.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/3.png)
 
 
