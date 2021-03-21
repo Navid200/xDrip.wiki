@@ -16,4 +16,8 @@ Tap on the treatment (syringe) symbol on the main screen.
 
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/2.png)
 
-This opens a form mainly showing a numeric pad. At the bottom right corner, long press on the microphone symbol. A keyboard will appear. Type "Hard Reset Transmitter". You will see a message confirming the attempt will be made.
+This opens a form mainly showing a numeric pad. At the bottom right corner, long press on the microphone symbol.
+
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/3.png)
+
+A keyboard will appear. Type "Hard Reset Transmitter". You will see a message confirming the attempt will be made.
