@@ -22,4 +22,4 @@ This opens a form mainly showing a numeric pad. At the bottom right corner, long
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/3.png)
 
 
-A keyboard will appear. Type "Hard Reset Transmitter". You will see a message confirming the attempt will be made.
+A keyboard will appear. Type "Hard Reset Transmitter" without the quotes.  You will see a message confirming the attempt will be made.
