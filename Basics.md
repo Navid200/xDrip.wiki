@@ -95,6 +95,6 @@ A common mistake is to replace an old transmitter with a new one, stop sensor, c
 If you need to clear the queue, tap on the syringe symbol on the main screen to open the treatment menu. Long press the microphone symbol at the bottom right corner. Enter "clear transmitter queue" without the quotes.  
 <br/>
 
-### Dexcom Receiver
+### Dexcom G6 Receiver
 If you have a Dexcom receiver and like to use it, you have to be careful. The intelligence is in the transmitter. If you have started a sensor from the receiver, you don't need to also start it from xDrip. If you have entered the calibration code from the receiver, you don't need to enter it also from xDrip.  
 <br/>
