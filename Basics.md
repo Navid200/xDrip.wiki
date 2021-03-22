@@ -14,9 +14,10 @@ If you want to use xDrip, you should ideally uninstall the Dexcom app first. If 
 <br/>
 
 ### Battery Optimization
-Disable battery optimization of xDrip in Android.
-
+Disable battery optimization of xDrip in Android.  
 Generally, this is at Android settings -> Apps -> xDrip+ -> Advanced -> Battery.  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/dis-bat-opt.png)  
+
 However, depending on device and Android version, you may need to look elsewhere or disable more than one item. It's best to search online for how to disable battery optimization on your device.  
 <br/>
 
