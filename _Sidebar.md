@@ -3,4 +3,5 @@
 [Battery Optimization](https://github.com/Navid200/xDrip/wiki/Battery-Optimization)  
 [Location and Bluetooth](https://github.com/Navid200/xDrip/wiki/Android-Location-and-Bluetooth)  
 [Bluetooth Pair](https://github.com/Navid200/xDrip/wiki/Don't-initiate-Android-pair)  
-[System Status Pages](https://github.com/Navid200/xDrip/wiki/System-Status)
+[System Status Pages](https://github.com/Navid200/xDrip/wiki/System-Status)  
+[Connectivity](https://github.com/Navid200/xDrip/wiki/Connectivity)
