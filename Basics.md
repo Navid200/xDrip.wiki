@@ -45,3 +45,46 @@ The value shown in front of "Last Connected" on the G5/G6 status page, under nor
 When there is a connectivity issue, this value will grow beyond 5 minutes, or there will be no "Last Connected:" shown, even when the transmitter and the phone are next to each other.
 
 If there is no proper connectivity, you should not start a sensor. Neither should you attempt to perform a hard reset, calibrate, or stop sensor. You need to first solve the connectivity issue. Most likely, your xDrip settings are incorrect.  
+<br/>
+
+### Transmitter Battery
+The battery voltage at which the transmitter fails varies considerably from transmitter to transmitter. For a G6, a Voltage B (system status page) of 270 should be fine.
+
+But, it's a better idea to keep an eye on this voltage. You can record the value in a spreadsheet along with the date. Later, you can create a graph showing Voltage B versus date. The value decreases over time. But, as the battery approaches end of life, the rate at which the voltage drops increases, and you can clearly see it in the graph.  
+<br/>
+
+### G6 Transmitter end of life
+You can see "Transmitter Days" on the G5/G6 system status page. When "Transmitter Days" is 99, it's your last chance to start (or restart) a sensor. Such a sensor will continue to work for 10 days. If the second character of your G6 serial number is a letter (or if it is 1 and the firmware version is 1.6.5.27) , you will not be able to hard reset the transmitter to reset the number of days to 0.
+
+If "Transmitter Days" is 100 or greater, you will not be able to start or restart a sensor any longer in native mode.  
+<br/>
+
+### Native Mode
+You will be using the native mode by enabling "Native Algorithm" on the Settings -> G5/G6 Debug Settings page. The transmitter converts raw values to blood glucose values and transmits those.  In native mode, xDrip shows the blood glucose values sent by the transmitter.
+
+If you walk away from your phone for a short while, when you return, on the next read cycle, the missing readings will be backfilled (up to 3 hours).
+
+The calibration graph is not relevant in native mode because it is the transmitter that does the calibration, not xDrip. You can calibrate. But, don't manipulate the calibration graph hoping for an impact.
+
+The main advantage of G6 over G5, factory calibration, exists in native mode only.
+
+Proper, and complete, operation in Native mode will cease at the end of day 99 (105 for G5) when the system status page shows 100 (106 for G5) transmitter days. Then, when the current sensor stops, to continue in Native mode, you will need to hard reset the transmitter.  
+<br/>
+
+### Non‐Native Mode
+You will be using the non-native mode by disabling "Native Algorithm" on the Settings -> G5/G6 Debug Settings page. You have the option of disabling the Native Algorithm on G5. You can also do that with G6, in Engineering mode only, if the second character of the G6 serial number is 0 or 1.
+
+In non-native mode, xDrip receives raw values from the transmitter and converts them to blood glucose values and shows those.
+
+If there are missed readings, they will not be backfilled.
+
+The G6 factory calibration is not present in non-native mode.
+
+In non-native mode, the sensor will not stop until the user stops it.
+
+The transmitter's full functionality will not end after 100 days (or 106 days with G5).  
+<br/>
+
+### Dexcom Receiver
+If you have a Dexcom receiver and like to use it, you have to be careful. The intelligence is in the transmitter. If you have started a sensor from the receiver, you don't need to also start it from xDrip. If you have entered the calibration code from the receiver, you don't need to enter it also from xDrip.  
+<br/>
