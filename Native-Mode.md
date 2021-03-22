@@ -6,4 +6,4 @@ The calibration graph is not relevant in native mode because it is the transmitt
 
 The main advantage of G6 over G5, factory calibration, exists in native mode only.
 
-Proper, and complete, operation in Native mode will cease at the end of day 99 (105 for G5) when the system status page shows 100 (106 for G5) transmitter days. Then, when the current sensor stops, to continue in Native mode, you will need to hard reset the transmitter
+Proper, and complete, operation in Native mode will cease at the end of day 99 (105 for G5) when the system status page shows 100 (106 for G5) transmitter days. Then, when the current sensor stops, to continue in Native mode, you will need to hard reset the transmitter.
