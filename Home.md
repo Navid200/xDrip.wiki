@@ -1,2 +1,2 @@
 
-xDrip+ as a G5 or G6 collector
+xDrip+ as a G5/G6 collector
