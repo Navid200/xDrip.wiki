@@ -8,4 +8,4 @@
 [Transmitter Battery](https://github.com/Navid200/xDrip/wiki/Transmitter-Battery)  
 [G6 Transmitter end of life](https://github.com/Navid200/xDrip/wiki/G6-Transmitter-end-of-life)  
 [Native Mode](https://github.com/Navid200/xDrip/wiki/Native-Mode)  
-[Non-native mode](https://github.com/Navid200/xDrip/wiki/Non%E2%80%90Native-Mode)
+[Non-Native Mode](https://github.com/Navid200/xDrip/wiki/Non%E2%80%90Native-Mode)
