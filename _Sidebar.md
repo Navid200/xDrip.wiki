@@ -5,4 +5,5 @@
 [Bluetooth Pair](https://github.com/Navid200/xDrip/wiki/Don't-initiate-Android-pair)  
 [System Status Pages](https://github.com/Navid200/xDrip/wiki/System-Status)  
 [Connectivity](https://github.com/Navid200/xDrip/wiki/Connectivity)  
-[Transmitter Battery](https://github.com/Navid200/xDrip/wiki/Transmitter-Battery)
+[Transmitter Battery](https://github.com/Navid200/xDrip/wiki/Transmitter-Battery)  
+[G6 Transmitter end of life](https://github.com/Navid200/xDrip/wiki/G6-Transmitter-end-of-life)
