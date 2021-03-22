@@ -1,1 +1,1 @@
-1
+[Transmitter Expiry](https://github.com/Navid200/xDrip/wiki/Transmitter-Expiry)
