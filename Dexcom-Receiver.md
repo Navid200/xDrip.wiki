@@ -1,1 +1,0 @@
-If you have a Dexcom receiver and like to use it, you have to be careful. The intelligence is in the transmitter. If you have started a sensor from the receiver, you don't need to also start it from xDrip. If you have entered the calibration code from the receiver, you don't need to enter it also from xDrip.
