@@ -1,3 +1,0 @@
-You can see "Transmitter Days" on the G5/G6 system status page. When "Transmitter Days" is 99, it's your last chance to start (or restart) a sensor. Such a sensor will continue to work for 10 days. If the second character of your G6 serial number is a letter (or if it is 1 and the firmware version is 1.6.5.27) , you will not be able to hard reset the transmitter to reset the number of days to 0.
-
-If "Transmitter Days" is 100 or greater, you will not be able to start or restart a sensor any longer.
