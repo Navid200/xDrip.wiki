@@ -7,3 +7,7 @@ Enable Native Algorithm only if you have to.  If you do, make sure to enable pre
 
 [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 
+Disable Battery Optimization  [link](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)  
+
+
+
