@@ -8,7 +8,4 @@ If the firmware version is 1.6.5.27, you can continue to use the transmitter aft
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 
-* Disable Battery Optimization.      [link](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)  
-
-* Enable Location and Bluetooth.     [link](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth) 
 
