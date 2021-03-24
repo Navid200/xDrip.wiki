@@ -103,3 +103,8 @@ If you need to clear the queue, tap on the syringe symbol on the main screen to 
 ### Dexcom G6 Receiver
 If you have a Dexcom G6 receiver and like to use it, you have to be careful. The intelligence is in the transmitter. If you have started a sensor from the receiver, you don't need to also start it from xDrip. If you have entered the calibration code when you started the sensor from the receiver, you don't need to enter it also from xDrip.  
 <br/>
+
+### Engineering Mode  
+In engineering mode, you can access some capabilities that are not available otherwise.  But, such settings are not needed under normal circumstances.  Therefore, you should not enable engineering mode by default.  
+To enable engineering mode, tap on the treatment menu on the syringe symbol on the main screen.  Long press the microphone symbol at the bottom right corner of the form.  Enter "enable engineering mode", without the quotes.  
+ 
