@@ -9,5 +9,5 @@ Enable Native Algorithm only if you have to.  If you do, make sure to enable pre
 
 Disable Battery Optimization  [link](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)  
 
-
+Enable Location and Bluetooth [link](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)  
 
