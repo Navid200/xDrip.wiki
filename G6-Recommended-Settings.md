@@ -5,3 +5,4 @@ Make sure to disable preemptive restarts if the firmware version is 1.6.5.27 or 
 
 [Settings -> Less common settings -> Other misc options](https://github.com/Navid200/xDrip/blob/master/Documentation/images/other-misc-recommended.png)  
 
+[Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
