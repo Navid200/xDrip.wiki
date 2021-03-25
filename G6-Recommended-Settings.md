@@ -8,4 +8,4 @@ If the firmware version is 1.6.5.27, you can continue to use the transmitter aft
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 
-
+* Restart the phone.
