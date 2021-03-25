@@ -23,7 +23,7 @@ If yes, clear the queue: &nbsp; Tap on the syringe symbol on the main screen.  L
 
 7.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  If you are replacing sensor, do it now.  If there is bleeding, use Q-tips to absorb the blood.  Ideally, you won't allow any blood to get to the contacts without wiping away the dielectric grease.  
 
-8.  If you are starting a new transmitter, enter the new transmitter serial number on the transmitter ID page: &nbsp; Settings&nbsp;->&nbsp;Dexcom&nbsp;Transmitter&nbsp;ID.   
+8.  If you are starting a new transmitter, enter the new transmitter serial number on the transmitter ID page: &nbsp; Settings&nbsp;&#8209;>&nbsp;Dexcom&nbsp;Transmitter&nbsp;ID.   
 
 9.  Clean the transmitter contacts using rubbing alcohol.  Wait for it (10 seconds) to dry.  Snap the transmitter into the sensor.  
 
