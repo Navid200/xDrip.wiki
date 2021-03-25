@@ -13,9 +13,9 @@ If you are coming from G5, or another CGM, you need to get used to factory calib
 
 3.  Adjust xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings).  
 
-4.  Disable battery optimization as explained in "Basics".  
+4.  Disable battery optimization as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)".  
 
-5.  For Android 11, enable background location access as explained in "Basics".  
+5.  For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
 
 6.  Is there a "Start G6 Sensor" stuck in the queue on the G5/G6 status page?
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/queue-stuck.png)  
