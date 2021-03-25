@@ -99,7 +99,6 @@ There will be a queue entry shown on the G5/G6 status page after you issue a com
 
 If you submit a command when there is no proper connectivity, you may end up with the command stuck in the queue.  After you establish connectivity, the command may be sent to the transmitter.  There is no problem with submitting "stop sensor" if there is no active session.      
 If you need to clear the queue, tap on the syringe symbol on the main screen to open the treatment menu. Long press the microphone symbol at the bottom right corner. Enter "clear transmitter queue" without the quotes.  
-If the command in the queue is a "stop sensor", you can just correct the connectivity.  
 
 A common mistake is to replace an old transmitter with a new one, stop sensor, change transmitter ID, and start sensor right away. This could result in the new transmitter never receiving the start command at the right time. The outcome is no readings after the 2-hour warm-up.  
 <br/>
