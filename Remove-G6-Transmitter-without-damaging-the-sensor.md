@@ -27,8 +27,8 @@ The following figure shows an image of the transmitter snapped into a sensor.
 The same is shown in the next figure with only the prong on one side snapped in.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-sensor2.png)  
 
-This is because the compressed flexible material between the sensor and the transmitter.  The material pushes the transmitter away from the sensor.  This is why it is enough to just release the prong.  Then, the transmitter is tilted and the prong will never snap back in unless you apply pressure on top of the transmitter, which you shouldn't when you want to remove the transmitter.  
+This is because of the compressed flexible material between the sensor and the transmitter.  The material pushes the transmitter away from the sensor.  This is why it is enough to just release the prong.  Then, the transmitter is tilted and the prong will never snap back in unless you apply pressure on top of the transmitter, which you shouldn't when you want to remove the transmitter.  
 
 The following clip shows how the transmitter can be removed using the tool we created.  Gently insert the plastic strip between the transmitter and the sensor on one side as shown until you hear or feel a click.  
-Then, do the same on the other side.
+Then, do the same on the other side.  
 [![TX removal clip](https://img.youtube.com/vi/T7ZioU8cvts/0.jpg)](https://www.youtube.com/watch?v=T7ZioU8cvts)
