@@ -1,5 +1,4 @@
-A G6 transmitter is shown in the following figure.   
-Where the sensor prong latches is marked in the figure.  
+A G6 transmitter is shown in the following figure.  Where the sensor prong latches is marked in the figure.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-side-2.png)  
 
 A sensor is shown in the following figure.  
@@ -16,13 +15,13 @@ Use scissors to cut the section highlighted in the following figure from the top
 Use sharp scissors to round the two corners.  Now, we have our tool.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut-tool-2.png)  
 
-The following figure shows an image of the transmitter snapped into a sensor.  
+The following figure shows an image of the transmitter snapped into the sensor.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-in-sensor.png)  
 
 The same is shown in the next figure with only the prong on one side snapped in.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-sensor2.png)  
 
-This is because of the compressed flexible material between the sensor and the transmitter.  The material pushes the transmitter away from the sensor.  This is why it is enough to just release the prong.  Then, the transmitter is tilted and the prong will never snap back in unless you apply pressure on top of the transmitter, which you shouldn't when you want to remove the transmitter.  
+This is because of the compressed flexible material between the sensor and the transmitter.  The material pushes the transmitter away from the sensor.  This is why it is enough to just release the prong.  Then, the transmitter is tilted and the prong will never snap back in unless you apply pressure on top of the transmitter, which you shouldn't if you want to remove the transmitter.  
 
 The following clip shows how the transmitter can be removed using the tool we created.  Gently insert the plastic strip between the transmitter and the sensor on one side as shown until you hear or feel a click.  
 Then, do the same on the other side.  
