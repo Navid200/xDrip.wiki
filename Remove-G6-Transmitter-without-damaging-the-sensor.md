@@ -21,4 +21,4 @@ Use scissors to cut the section highlighted in the following figure from the top
 Use sharp scissors to round the two corners.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut-tool-2.png)  
 
-[![IMAGE ALT TEXT HERE](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut-tool-2.png)](https://youtu.be/BodVbhsC2zc)  
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/BodVbhsC2zc/0.jpg)](https://www.youtube.com/watch?v=BodVbhsC2zc)
