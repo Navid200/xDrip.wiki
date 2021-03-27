@@ -1,5 +1,5 @@
 You should update xDrip to the November 27, 2020 release or any release after that.  That will stop the frequent pair requests.  
-You can access the Nightly releases [here](https://github.com/NightscoutFoundation/xDrip/releases).  
+You can access the Nightly releases [here](https://github.com/NightscoutFoundation/xDrip/releases).  Just install over.  No need to uninstall first.  January 29, 2021 is a recommended release now.  
 
 If after you update, you experience connectivity issues, you should verify your xDrip and Android settings.  
 
