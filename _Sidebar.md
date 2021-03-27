@@ -1,7 +1,7 @@
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
+
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
-
 [Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)  
 
 [Frequent Bluetooth Pair Requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
