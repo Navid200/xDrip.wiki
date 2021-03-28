@@ -95,7 +95,9 @@ The transmitter's full functionality will not end after 100 days (or 106 days wi
 <br/>
 
 ### Queue
-There will be a queue entry shown on the G5/G6 status page after you issue a command. Typical commands are "Start Sensor", "Stop Sensor", or "Calibrate". Hard reset transmitter is also a command. Wait for the queue to clear before you issue another command. Commands are sent from your phone to the transmitter. The transmitter needs to acknowledge (resulting in no queue shown on system status page) before you can issue another command if you expect the second command to be executed as well.    
+There will be a queue entry shown on the G5/G6 status page after you issue a command.  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png)  
+Typical commands are "Start Sensor", "Stop Sensor", or "Calibrate". Hard reset transmitter is also a command. Wait for the queue to clear before you issue another command. Commands are sent from your phone to the transmitter. The transmitter needs to acknowledge (resulting in no queue shown on system status page) before you can issue another command if you expect the second command to be executed as well.    
 
 If you submit a command when there is no proper connectivity, you may end up with the command stuck in the queue.  After you establish connectivity, the command may be sent to the transmitter.  There is no problem with submitting "stop sensor" if there is no active session.      
 If you need to clear the queue, tap on the syringe symbol on the main screen to open the treatment menu. Long press the microphone symbol at the bottom right corner. Enter "clear transmitter queue" without the quotes.  
