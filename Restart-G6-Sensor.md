@@ -1,16 +1,16 @@
 # Work in progress
 
 
-**Please read the entire page before starting.  If you use the original code, your readings will be significantly high in error after warm-up possibly resulting is hypoglycemia in a closed-loop system.**    
+**Please read the entire page before starting.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
 
 You can use the original calibration code for restart or you can restart in no-code mode.  The pros and cons of each are summarized in the following table as well as the consequences for a closed-loop system.  
 
 |   | No-Code Mode | Original Code |  
 | - | ------------ | ------------- |  
 | How | Enter 0000 as calibration code after start. | Enter original calibration code after start. |  
-| Pro  | Readings will be correct after warm-up. | You will not need to calibrate once a day. |  
-| Con  | You will have to calibrate once a day. | Readings will be considerably in error (high) after warm-up. |  
-| Consequence | Can close loop right after 2-hour warm-up. | Need an extra hour after warm-up (calibrations) before closing loop. |  
+| Pro  | Correct readings after warm-up | No need to calibrate once a day |  
+| Con  | Have to calibrate once a day | Considerably incorrect (high) readings after warm-up |  
+| Close loop after warm-up | Right away | An extra hour for calibrations |  
 <br/>  
 
 1. Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.  
