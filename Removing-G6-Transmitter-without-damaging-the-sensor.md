@@ -5,7 +5,7 @@ A sensor is shown in the following figure.
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-snsr-top.png)    
 
 The flexible material puts pressure on the transmitter.  When snapping in the transmitter, the pressure you sense is from this material.  
-When the transmitter is properly seated into the sensor, the two sensor prongs latch into the sides of the transmitter and the contacts and their surrounding material keep the transmitter tightly in place.  
+When the transmitter is properly seated into the sensor, the two sensor prongs latch into the sides of the transmitter, and the contacts and their surrounding material keep the transmitter tightly in place.  
 
 To remove the transmitter, we need to gently push the prongs away from the transmitter.  We can do that using a very thin but sturdy object.  The following shows how you can use the plastic packaging of a sensor for creating such a tool.
 
@@ -18,7 +18,10 @@ Use sharp scissors to round the two corners.  Now, we have our tool.
 The following figure shows an image of the transmitter snapped into the sensor.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-in-sensor.png)  
 
-The same is shown in the next figure with only the prong on one side snapped in.  
+You can see the prong snapped in in the following figure.  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-snsr-side.png)  
+
+If you gently insert the larger end of the plastic strip, with rounded corners, between the sensor and transmitter where the prong is located, the prong will release as shown in the next figure.    
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-sensor2.png)  
 
 This is because of the compressed flexible material between the sensor and the transmitter.  The material pushes the transmitter away from the sensor.  This is why it is enough to just release the prong.  Then, the transmitter is tilted and the prong will never snap back in unless you apply pressure on top of the transmitter, which you shouldn't if you want to remove the transmitter.  
