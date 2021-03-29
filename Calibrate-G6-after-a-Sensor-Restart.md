@@ -1,5 +1,3 @@
-# Work in progress
-
 1. Disable Settings -> Less common settings -> Advanced Calibration -> Double Calibrations  
 
 2. If you entered 0000 for the calibration code, when you restarted, enter calibrations when the transmitter asks for them using the corresponding pop-up form.  
