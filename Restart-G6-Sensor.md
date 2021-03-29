@@ -3,22 +3,36 @@
 
 **Please read the entire page before starting.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
 
-You can use the original calibration code for restart or you can restart in no-code mode.  The pros and cons of each are summarized in the following table as well as the consequences for a closed-loop system.  
+Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.   If your sensor has unexpectedly stopped, restarting will not resolve the underlying problem.  
+
+You can use the original calibration code for restart or you can restart in no-code mode.  The pros and cons of each are summarized in the following table as well as the consequences on a closed-loop system.  
 
 |   | No-Code Mode | Original Code |  
 | - | ------------ | ------------- |  
 | How | Enter 0000 as calibration code after start. | Enter original calibration code after start. |  
 | Pro  | Correct readings after warm-up | No need to calibrate once a day |  
-| Con  | Have to calibrate once a day | Considerably incorrect (high) readings after warm-up |  
+| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up * |  
 | Close loop after warm-up | Right away | An extra hour for calibrations |  
 <br/>  
 
-1. Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.  
-2. Tap on stop sensor (top left menu). Tap on "STOP SENSOR".  You should do this even if the sensor has already stopped if the "start sensor" option is not available. Wait 5 minutes.  
-3. Remove the transmitter without causing damage to the sensor ([see how](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)).  There is dielectric grease on the transmitter and sensor contacts. Don't wipe it off.  
-4. Wait 10 minutes from when you removed the transmitter.
+ 
+1. Tap on stop sensor (top left menu). Tap on "STOP SENSOR".  You should do this even if the sensor has already stopped if the "start sensor" option is not available. Wait 5 minutes.  
+2. Remove the transmitter without causing damage to the sensor ([see how](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)).  There is dielectric grease on the transmitter and sensor contacts. Don't wipe it off.  
+3. Wait 10 minutes from when you removed the transmitter.
 After you stopped sensor, there would be "stop sensor" in a queue item on the System status page. The queue would clear in about 10 to 15 minutes. Then, you would see Sensor: Stopped on the system status page. If you had a sensor start failed message, you may still see that message instead.
 Only after the "stop sensor" note has cleared the queue should you proceed.  
-5. Snap the transmitter back into the sensor.  
-6. Start Sensor.  Enter 0000 calibration code for no-code mode.  Use the original code otherwise.  See table above for pros and cons.  
-7. How to calibrate  
+4. Snap the transmitter back into the sensor.  
+5. Start Sensor.  Enter 0000 code for no-code mode, or the original code otherwise.  See table above for pros and cons.    
+6. After the 2-hour warm-up, you will need to calibrate.  
+
+<br/>  
+
+----
+
+\*  When we restart a G6 sensor with the original calibration code, we fool the transmitter to think that we are starting a new sensor.  Then, the transmitter thinks the sensor is on day 1.  But really, the sensor is on day 11 if we restarted after 10 days.  The impact of the immune system on the sensor This discrepancy results in incorrectly high readings after warm-up.  
+
+----
+
+As a sensor ages, the accuracy diminishes. You should occasionally check your blood glucose, with your glucose meter, to verify accuracy, and calibrate to reduce error when needed.
+Eventually, the noise level may increase as well. Noise is the rapid oscillatory fluctuation of readings that is not a real representation of your blood glucose.
+
