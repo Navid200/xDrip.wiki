@@ -1,7 +1,7 @@
 # Work in progress
 
 
-**Please read the entire page before starting.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
+**Please read the entire page before starting.  You should not restart if you are not aware of the risks and consequences.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
 
 Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.   If your sensor has unexpectedly stopped, restarting will not resolve the underlying problem.  
 
