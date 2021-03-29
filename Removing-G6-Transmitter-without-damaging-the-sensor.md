@@ -28,4 +28,8 @@ This is because of the compressed flexible material between the sensor and the t
 
 The following clip shows how the transmitter can be removed using the tool we created.  Gently insert the plastic strip between the transmitter and the sensor on one side as shown until you hear or feel a click.  
 Then, do the same on the other side.  
-[![TX removal clip](https://img.youtube.com/vi/T7ZioU8cvts/0.jpg)](https://www.youtube.com/watch?v=T7ZioU8cvts)
+[![TX removal clip](https://img.youtube.com/vi/T7ZioU8cvts/0.jpg)](https://www.youtube.com/watch?v=T7ZioU8cvts)  
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=T7ZioU8cvts
+" target="_blank"><img src="http://img.youtube.com/vi/T7ZioU8cvts/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
