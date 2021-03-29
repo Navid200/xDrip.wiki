@@ -3,6 +3,7 @@
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
 [Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)  
+[Restart G6 Sensor](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 
 [Removing a G6 Transmitter from Sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after Restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
