@@ -8,6 +8,7 @@
    - Only calibrate when the trend is flat or close to flat.  You can calibrate once every 20 minutes.  The initial calibration option will always show as "Initial Calibration".
    - The following image shows how two consecutive calibrations were used to bring the readings close enough to the correct values.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cal-rstrt.png)  
+   - Check your blood glucose with your blood glucose meter 24 hours after calibrations.  You will need to calibrate high then.  The corrections you made immediately after warm-up will cause your readings to be too low the next day.  The magnitude of the error, however, will not be as significant as the original error after warm-up.  You should check your blood glucose occasionally and make calibrations if needed.    
 
 
 
