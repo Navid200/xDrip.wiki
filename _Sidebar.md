@@ -5,6 +5,7 @@
 [Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)  
 
 [Removing a G6 Transmitter from Sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
+[Calibrate G6 after Restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
 
 [Frequent Bluetooth Pair Requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
