@@ -7,7 +7,7 @@
 
    - To calibrate, use the initial calibration option from the top left menu.  After a restart, the option will appear after you get your third reading.  
 
-   - Only calibrate when the trend is flat or close to flat.  You can calibrate once every 20 minutes.  The initial calibration option will always show as "Initial Calibration".  
+   - Only calibrate when the trend is flat or close to flat.  You can calibrate once every 20 minutes.  The calibration option will always show as "Initial Calibration" even after you have performed calibrations already.  
 
    - You will see messages suggesting that the calibration has been rejected or deleted.  You can ignore those messages.  
 
