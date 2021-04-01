@@ -9,6 +9,8 @@
 
    - Only calibrate when the trend is flat or close to flat.  You can calibrate once every 20 minutes.  The initial calibration option will always show as "Initial Calibration".  
 
+   - You will see messages suggesting that the calibration has been rejected or deleted.  You can ignore those messages.  
+
    - The following image shows how two consecutive calibrations were used to bring the readings close enough to the correct values.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cal-rstrt.png)  
 
