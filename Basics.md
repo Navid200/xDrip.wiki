@@ -28,6 +28,7 @@ In Android, you should have Location and Bluetooth active. If you put your phone
 For Android 11, you should enable background location access.  
 Android Settings -> App Settings -> xDrip -> Location  
 Choose "Allow all the time".  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/location-android11.png)  
 <br/>
 
 ### Don't initiate Android pair
