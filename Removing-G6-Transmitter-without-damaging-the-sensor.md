@@ -12,7 +12,7 @@ To remove the transmitter, we need to gently push the prongs away from the trans
 Use scissors to cut the section highlighted in the following figure from the top of a G6 sensor plastic package.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-snsr-pckg.png)  
 
-Use sharp scissors to round the two corners.  Now, we have our tool.  
+Use sharp scissors to round the two corners.  Now, we have our tool.  Please keep away from children, or pets, as this is small and can be a choking hazard.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut-tool-2.png)  
 
 The following figure shows an image of the transmitter snapped into the sensor.  
