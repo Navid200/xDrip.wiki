@@ -22,7 +22,8 @@ If you are coming from G5, or another CGM, you need to get used to factory calib
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/queue-stuck.png)  
 If yes, clear the queue: &nbsp; Tap on the syringe symbol on the main screen.  Long press on the microphone symbol at the bottom  right corner of the form.  Enter "clear transmitter queue" without the quotes.  
 
-7.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  If you are replacing sensor, do it now.  If there is bleeding, use Q-tips to absorb the blood.  Ideally, you won't allow any blood to get to the contacts without wiping away the dielectric grease.  
+7.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  
+If you are replacing sensor, do it now.  If there is bleeding, use Q-tips to absorb the blood.  Keep doing that, and don't allow any blood to get to the contacts, until bleeding stops.    
 
 8.  If you are starting a new transmitter, enter the new transmitter serial number on the transmitter ID page: &nbsp; Settings&nbsp;&#8209;>&nbsp;Dexcom&nbsp;Transmitter&nbsp;ID.   
 
