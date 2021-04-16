@@ -1,11 +1,12 @@
 These are the recommended xDrip settings for G6 for the January 29, 2021 release or later.  
 
 * [Settings -> G5/G6 Debug Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-recommended-settings.png)  
+Enable all recommended settings even if you see "G5" in the description.  
 Make sure to disable preemptive restarts if the firmware version is 1.6.5.27 or subsequent to it.  Otherwise, the sensor will stop on day 9 instead of 10.  To do that, you need to tap on "Preemptive restarts" so that you can access the setting.    
 
 * [Settings -> Less common settings -> Other misc options](https://github.com/Navid200/xDrip/blob/master/Documentation/images/other-misc-recommended.png)  
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
-Enable all the recommended settings even if they show "G5" in the description.  
+Enable all the recommended settings even if you see "G5" in the description.  
 
 * Restart the phone.
