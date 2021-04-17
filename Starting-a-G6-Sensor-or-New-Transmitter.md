@@ -32,7 +32,8 @@ If you are replacing the sensor, do it now.  If there is bleeding, use Q-tips to
 10.  Monitor the G5/G6 system status page. Every 5 minutes, a read cycle completes.  
 One of the very important entries on the page is "Last Connected". The value in front of it represents when the last read was performed. The value gradually increases but just before reaching 5 minutes, it should roll back to 0. This cycle is supposed to repeat once every 5 minutes. If the "last connected" value grows greater than 5 minutes, or if it does not exist, you don't have proper connectivity. In that case, don't proceed before figuring out why. Perhaps, your settings are incorrect.  
 
-11.   Only after establishing proper connectivity, and only if you have waited for the queue to clear, should you start sensor.  Carefully, enter the 4-digit calibration code from the sensor adhesive cover when asked. Keep the code if you intend to restart the sensor. In 2 hours, your readings will start with no need for initial calibrations.  
+11.   Only after establishing proper connectivity, and only if you have waited for the queue to clear, should you start sensor.  For example, if you have stopped (previous) sensor, wait until you see "Stopped" on the G5/G6 status page.  
+Carefully, enter the 4-digit calibration code from the sensor adhesive cover when asked. Keep the code if you intend to restart the sensor. In 2 hours, your readings will start with no need for initial calibrations.  
 
 
 
