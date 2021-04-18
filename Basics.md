@@ -14,6 +14,12 @@ You cannot have both xDrip and Dexcom app (or modified Dexcom app) receiving dir
 If you want to use xDrip, you should ideally uninstall the Dexcom app first. If you need to use both, only one can be a collector and the other must be a follower.  
 <br/>
 
+### Phone Time Accuracy
+Sync your phone clock to the network (Android Settings).  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/phone_time.png)  
+If you don't, the transmitter could malfunction and it will not be easy to figure out why.  
+<br/>
+
 ### Battery Optimization
 Disable battery optimization of xDrip in Android.  
 Generally, this is at Android settings -> Apps -> xDrip+ -> Advanced -> Battery.  
