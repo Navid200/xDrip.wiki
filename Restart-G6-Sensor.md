@@ -20,7 +20,7 @@ After you stopped sensor, there would be "stop sensor" in a queue item on the G5
 Only after the "stop sensor" note has cleared the queue should you proceed.  
 4. Snap the transmitter back into the sensor.  
 5. Start Sensor.  Enter 0000 code for no-code mode, or the original code otherwise.  See table above for pros and cons.    
-6. After the 2-hour warm-up, you will need to calibrate.  But, you should calibrate in small steps to avoid a confused calibration error ([see how](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)).  
+6. After the 2-hour warm-up, you will need to calibrate.  In case of the original code option, you should calibrate in small steps to avoid a confused calibration error ([see how](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)).  
 
 <br/>  
 
