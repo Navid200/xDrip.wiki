@@ -11,4 +11,8 @@ Enable all the recommended settings even if you see "G5" in the description.
 
 * Use Android Settings to sync its time with the network.   
 
+* Disable battery optimization as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)".  
+
+* For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
+
 * Restart the phone.
