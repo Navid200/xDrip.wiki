@@ -7,6 +7,8 @@ Enable Native Algorithm only if you have to.  If you don't know what it is, leav
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 
+* Use Android Settings to sync its time with the network.  
+
 * Restart the phone.  
 
 
