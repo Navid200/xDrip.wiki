@@ -9,6 +9,10 @@ Enable Native Algorithm only if you have to.  If you don't know what it is, leav
 
 * Use Android Settings to sync its time with the network.  
 
+* Disable battery optimization as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)".  
+
+* For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
+
 * Restart the phone.  
 
 
