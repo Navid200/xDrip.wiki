@@ -9,7 +9,7 @@ Make sure to disable preemptive restarts if the firmware version is 1.6.5.27 or 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 Enable all the recommended settings even if you see "G5" in the description.  
 
-* Use Android Settings to sync its time with the network.   
+* Use Android Settings to [sync](https://github.com/Navid200/xDrip/wiki/Basics#phone-time-accuracy) its time with the network.  
 
 * Disable battery optimization as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)".  
 
