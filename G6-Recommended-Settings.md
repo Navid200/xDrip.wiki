@@ -15,4 +15,7 @@ Enable all the recommended settings even if you see "G5" in the description.
 
 * For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
 
-* Restart the phone.
+* Restart the phone.  
+
+<br/>
+If your phone is Galaxy S21 Ultra, and after following all the recommendations on this page, still experience frequent disconnects, disable "Allow OB1 unbonding".  This is a work-around for an issue that will eventually be closed.  
