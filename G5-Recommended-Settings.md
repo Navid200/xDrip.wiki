@@ -4,6 +4,7 @@ These are the recommended xDrip for G5 for the January 29, 2021 release or later
 Enable Native Algorithm only if you have to.  If you don't know what it is, leave it disabled.  
 
 * [Settings -> Less common settings -> Other misc options](https://github.com/Navid200/xDrip/blob/master/Documentation/images/other-misc-recommended.png)  
+Enable Samsung workarounds even if your phone is not Samsung.  
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 
