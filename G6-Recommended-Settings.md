@@ -5,7 +5,7 @@ Enable all recommended settings even if you see "G5" in the description.
 Make sure to disable preemptive restarts if the firmware version is 1.6.5.27 or subsequent to it.  Otherwise, the sensor will stop on day 9 instead of 10.  To do that, you need to tap on "Preemptive restarts" so that you can access the setting.    
 
 * [Settings -> Less common settings -> Other misc options](https://github.com/Navid200/xDrip/blob/master/Documentation/images/other-misc-recommended.png)  
-Enable Samsung workarounsd even if your phone is not Samsung.  
+Enable Samsung workarounds even if your phone is not Samsung.  
 
 * [Settings -> Less common settings -> Bluetooth Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/ble-recommended-stngs.png)  
 Enable all the recommended settings even if you see "G5" in the description.  
