@@ -1,4 +1,4 @@
-These are the recommended xDrip for G5 for the January 29, 2021 release or later.  
+These are the recommended settings for G5 for the January 29, 2021 release of xDrip or later.  
 
 * [Settings -> G5/G6 Debug Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g5-recommended-settings.png)  
 Enable Native Algorithm only if you have to.  If you don't know what it is, leave it disabled.  
