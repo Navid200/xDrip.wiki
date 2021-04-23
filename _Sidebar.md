@@ -1,3 +1,5 @@
+# Table of Contents  
+
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
