@@ -14,3 +14,5 @@
 [Hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Dielectric Grease G6](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)  
 [Restore Database](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
+
+a
