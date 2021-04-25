@@ -6,6 +6,7 @@ The first post is very important.  Keep it as short as possible.  But, ensure to
 * The first 2 characters of the transmitter serial number  
 * xDrip release  
 * Sensor age  
+* A snapshot of the G5/G6 system status page  
 
 Include a short description of what is wrong.  For example "No readings", or "Sensor Stopped".  
-Also, state if there is something that has changed.  For example, is this a new phone, or did you recently receive an Android patch, or, if the problem only occurs with a particular release of xDrip, or if you are new to xDrip.
+Also, state if there is something that has changed.  For example, is this a new phone, or did you recently receive an Android patch, or do you have a new transmitter, if the problem only occurs with a particular release of xDrip, or if you are new to xDrip, or if a new sensor started the issue. 
