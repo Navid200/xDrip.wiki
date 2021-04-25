@@ -1,0 +1,11 @@
+If you have followed all the instructions but, have no readings, post on [facebook](https://www.facebook.com/groups/xDripG5) or in the [Gitter room](https://gitter.im/jamorham/xDrip-plus).  The advantage of the facebook group is that it will be much easier to find your thread and every response to it.  
+
+The first post is very important.  Keep it as short as possible.  But, ensure to include the following:  
+* Phone brand and model  
+* Android version  
+* The first 2 characters of the transmitter serial number  
+* xDrip release  
+* Sensor age  
+
+Include a short description of what is wrong.  For example "No readings", or "Sensor Stopped".  
+Also, state if there is something that has changed.  For example, is this a new phone, or did you recently receive an Android patch, or, if the problem only occurs with a particular release of xDrip, or if you are new to xDrip.
