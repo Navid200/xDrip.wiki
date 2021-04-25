@@ -1,0 +1,10 @@
+Try the ascending volume profile.  
+When the alarm triggers, it starts silent.  Then, the alarm plays multiple times with 1-minute gaps in between.  Every time it plays, the volume increases a little bit.  Eventually, it plays it at the max. volume.  
+
+To enable it, go to  
+Settings -> Alarms and Alerts -> Glucose Alert Settings -> Alert Volume Profile,  
+and choose "Ascending Volume Profile".  
+
+If you cannot hear your alarm when you are in a noisy environment, this can solve the problem because it will eventually play the alarm at the very high volume.  
+
+If your alarm wakes up or annoys others around you, this can solve the problem because is starts playing at a very low volume and you can snooze it before the volume increases.  
