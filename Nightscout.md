@@ -3,6 +3,8 @@ Your readings are important because you need them to create a report for your en
 You yourself may like to create reports for different time periods in order to examine how your control has changed over long periods of time.  
 Without a repository, all your readings will be on your phone.  What happens if you lose your phone or if your phone is broken?  
 
+In addition, you can also use Nightscout as a server for your followers.  
+
 To set up Nightscout, you need to do a little bit of work.  There are detail instructions here:  
 [Instructions](http://nightscout.github.io/nightscout/new_user/?fbclid=IwAR0DxNdlDP0LaAb-Kyv8BlmmYJMVxTOTjFZVhOw2ToE2RfNggP9GTLw8o2M)  
 Give yourself some time to complete everything.  It's not something you can do in just 5 minutes.  
