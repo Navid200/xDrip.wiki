@@ -1,0 +1,1 @@
+In non-native mode, xDrip is in control as opposed to the transmitter.  
