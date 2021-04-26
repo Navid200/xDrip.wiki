@@ -1,0 +1,2 @@
+You cannot use both xDrip and the Dexcom app, or the modified Dexcom app, to collect from the same transmitter at the same time.  
+The only way you can see results from the same transmitter simultaneously is by using xDrip as a follower.
