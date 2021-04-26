@@ -24,7 +24,7 @@ The information is based on my experience as a user, and someone who helps other
 [How to calibrate after restarting a G6 sensor](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
 [What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[What's the easiest way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
+[Is there as easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Can I transfer readings from my previous phone?](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)  
 [How to hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
