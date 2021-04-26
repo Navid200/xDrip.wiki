@@ -3,7 +3,7 @@ Currently, xDrip cannot _import_ a database.  It has a database import function.
 The word _import_ may imply that the existing database will only be overwritten when there is data in the imported file, but, where there is no data in the imported file, the existing data will be maintained.  Unfortunately, that's not what xDrip does.
 xDrip deletes the entire existing database and then imports the new database.  
 
-Let's say you have bought a new phone.  The best course of action is to export the database from your old phone, and import it into the new phone before setting it up as a collector.  Otherwise, if you start collection on the new phone, importing the database from the old phone after will overwrite every collection the new phone has made.  The following list shows the recommended order.  
+Let's say you have bought a new phone.  The best course of action is to import the database into the new phone before setting it up as a collector.  Otherwise, if you start collection on the new phone, importing the database from the old phone after will overwrite every collection the new phone has made.  The following list shows the recommended order.  
 
 1. Export the database from the old phone.  The exported database will be placed in a zip file in the xdrip folder on the old phone.  
 2. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
