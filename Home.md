@@ -21,7 +21,7 @@ The information is based on my experience as a user, and someone who helps other
 [Pair request once every 5 minutes](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Is the transmitter alive?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
 [Can I remove a G6 transmitter from the sensor?](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
-[How should I calibrate after restarting a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
+[How to calibrate after restarting a G6 sensor](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
 [What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What's the easiest way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
