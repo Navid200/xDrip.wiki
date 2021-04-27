@@ -2,7 +2,7 @@ If the phone issues a pair request and you approve it and it pops up again in 5 
 You should update xDrip to the November 27, 2020 release or any release after that.  That will stop the frequent pair requests.  
 You can access the current stable release [here](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.08).  
 Use a web browser, like Chrome, to access.  Download the file with the apk suffix under "Assets".  
-Just install over.  No need to uninstall first.  Verify installation by checking the version, including date, shown at the top of the classic status page.  January 29, 2021 is a recommended release now.  
+Just install over.  No need to uninstall first.  Verify installation by checking the version, including date, shown at the top of the classic status page.  
 
 If after you update, you experience connectivity issues, you should verify your xDrip and Android settings.  
 
