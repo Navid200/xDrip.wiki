@@ -29,4 +29,4 @@ The information is based on my experience as a user, and someone who helps other
 [Is my transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [How long will my transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
-[Start t:slim or receiver](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
+[Start t:slim (receiver) or xDrip](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
