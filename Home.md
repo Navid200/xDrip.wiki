@@ -28,3 +28,4 @@ The information is based on my experience as a user, and someone who helps other
 [How to hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Is my transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [How long will my transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
+[How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
