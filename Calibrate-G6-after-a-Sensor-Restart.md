@@ -1,6 +1,6 @@
  * If you entered 0000 for the calibration code when you restarted, ensure double calibration is enabled:  
 Settings -> Less common settings -> Advanced Calibration -> Double Calibrations  
-Enter calibrations when the transmitter asks for them using the corresponding pop-up form.  
+Enter two calibration values when the transmitter asks for them using the corresponding pop-up form.    
 
  * If you entered the original calibration code when you restarted, your readings will start after the warm up and will be significantly higher than the correct values.  Disable Settings -> Less common settings -> Advanced Calibration -> Double Calibrations.  
    - If you make a calibration to correct the large error in one shot, you may get a confused calibration error, which stops readings and may never come back.  To avoid that, you should limit the correction to 20% of the reading.  
