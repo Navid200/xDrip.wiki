@@ -1,4 +1,4 @@
-If you have a t:slim pump, start your sensors on the pump.  
+If you have a t:slim pump, start your sensors on the pump, not on xDrip.  
 There is no need to start the same sensor also on xDrip or to enter the calibration code in xDrip.  
 The only item that needs the information is the transmitter.  
 After the warm-up period has completed, xDrip will pick up the session.  
