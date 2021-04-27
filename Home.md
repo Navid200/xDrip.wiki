@@ -15,7 +15,7 @@ The information is based on my experience as a user, and someone who helps other
 ### FAQ  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)  
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
-[Pair request once every 5 minutes](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
+[Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Is the transmitter alive?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
