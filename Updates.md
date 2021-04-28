@@ -1,0 +1,5 @@
+To download the latest stable version, go [here](https://github.com/NightscoutFoundation/xDrip/), and go to "Latest".  Download the file with .apk at the end, under "Assets" and install over.  No need to uninstall first.  
+
+To use the auto update, make sure you are on the update channel you desire first.  Go to Settings -> xDrip+ Update Settings.  
+Enable Automatic update check.  Under update channel, choose the channel you want.  Stable is tested the most.  Nightly has been released the latest.  Those are the two extremes.  
+You may need to restart.  Now, you will be notified when there is a new release in your selected channel.  
