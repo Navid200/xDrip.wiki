@@ -30,3 +30,4 @@ The information is based on my experience as a user, and someone who helps other
 [How long will my transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
+[How to update](https://github.com/Navid200/xDrip/wiki/Updates)  
