@@ -1,1 +1,3 @@
 When you use [native mode](https://github.com/Navid200/xDrip/wiki/Native-Algorithm), the sensor will stop after 10 days (7 days for G5).  To avoid that, you will need to use preemptive restart, which will automatically restart the sensor before it stops.  
+All G5 transmitter can use preemptive restarts.
+Only G6 transmitters whose firmware version is 1.6.5.25 can use preemptive restart.  That is all 80XXXX transmitters and some of 81XXXX transmitters.  
