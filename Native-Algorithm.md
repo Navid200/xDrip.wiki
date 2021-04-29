@@ -2,8 +2,10 @@ The sensor has no direct access to blood.  It has access to interstitial fluid. 
 
 When we use the native algorithm, the transmitter does the calibration.  In non-native mode, xDrip does the calibration.  The following table provides a comparison.  
 
-| Requirement / <br/> behavior | Native | Non-Native | Notes |
+| Behavior | Native | Non-Native | Notes |
 |  :--------------:            | :----: |   :----:   |-------|
-|Activate                      |Enable  |Disable     |Settings -> G5/G6 Debug Settings
+|Activate                      |Select  |Deselect     |Settings -> G5/G6 Debug Settings <br/> -> Native Algorithm
 |    Backfill                  | Yes    |  No        |Last 3 hours
-|Restart sensor                |Need to | No need    |The only way to avoid a restart, in native <br/> mode, is preemptive restart
+|Sensors keep going            |No      | Yes        |In native mode, only preemptive restart <br/> will keep the sensor going.
+|G6 factory calibration        |Yes     |No          |
+|Transmitter stops after <br/> 110 days (112 for G5) | Yes | No |Transmitter hard reset will reset the <br/> number of days to 0.
