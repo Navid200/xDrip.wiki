@@ -32,3 +32,4 @@ The information is based on my experience as a user, and someone who helps other
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [How to update](https://github.com/Navid200/xDrip/wiki/Updates)  
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
+[What is preemptive restart](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
