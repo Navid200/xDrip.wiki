@@ -1,1 +1,1 @@
-When you use native algorithm
+When you use [native mode](https://github.com/Navid200/xDrip/wiki/Native-Algorithm), the sensor will stop after 10 days (7 days for G5).  To avoid that, you will need to use preemptive restart, which will automatically restart the sensor before it stops.  
