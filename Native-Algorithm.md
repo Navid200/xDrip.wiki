@@ -3,6 +3,7 @@ The sensor has no direct access to blood.  It has access to interstitial fluid. 
 When we use the native algorithm, the transmitter does the calibration.  In non-native mode, xDrip does the calibration.  The following table provides a comparison.  
 
 If the second character of a G6 transmitter serial number is not 0 or 1, it does not transmitter raw values.  Therefore, it cannot be used in non-native mode.  All G5 transmitters can be used in either native or non-native mode.  
+A G6 can only be used in non-native mode (only 80XXXX or 81XXXX) in engineering mode.   
 <br/><br/>
  
 
