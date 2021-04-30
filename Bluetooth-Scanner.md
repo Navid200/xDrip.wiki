@@ -3,7 +3,7 @@ Sometimes, it may be necessary to verify that the transmitter is functioning.  Y
 
 [BLE Scanner](https://play.google.com/store/apps/details?id=com.macdom.ble.blescanner)  
 
-Install the app, on any Android phone.  It doesn't have to be the same phone that has xDrip on it.  
+Install the app, on any Android phone.  It doesn't have to be the same phone that has xDrip on it.  Be careful with the on-screen ads.  
 Run the app and give permission when requested.  Have the transmitter in the same room as the scanner.    
 It will start scanning for available Bluetooth devices it can find.  It will create a list.  You can scroll up and down to see all on the list.  
 Look for a device named Dexcom**, where ** are the last two characters of the transmitter serial number.  Beside it, you will see a negative number.  Write that down.  
@@ -12,3 +12,5 @@ You may need to wait up to 5 minutes to see the listing.  If the listing is not 
 
 If the listing never shows up, the transmitter is not transmitting.    
 If you see the listing, report it, as well as the value beside it, to the person who asked you for the scan.  
+
+You should uninstall the scanner after you are done.  
