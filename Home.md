@@ -35,3 +35,4 @@ The information is based on my experience as a user, and someone who helps other
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
+[How to clear the queue](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
