@@ -4,7 +4,7 @@ For example, if you don't have connectivity and there is a start sensor command 
 To clear the queue, tap on the syringe symbol on the main screen.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/syringe-symbol.png)  
 
-Long press the microphone symbol on the form.  
+Long press the microphone symbol at the bottom right corner of the form.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/treatment-menu.png)  
 <br/>
 
