@@ -16,7 +16,7 @@ If you are coming from G5, or another CGM, you need to get used to factory calib
 
 4.  Is there a "Start G6 Sensor" stuck in the queue on the G5/G6 status page?
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/queue-stuck.png)  
-If yes, clear the queue: &nbsp; Tap on the syringe symbol on the main screen.  Long press on the microphone symbol at the bottom  right corner of the form.  Enter "clear transmitter queue" without the quotes.  
+If yes, [clear the queue](https://github.com/Navid200/xDrip/wiki/Clear-Queue).    
 
 5.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  
 If you are replacing the sensor, do it now.  If there is bleeding, use Q-tips to absorb the blood.  Keep doing that, and don't allow any blood to get to the contacts, until bleeding stops.    
