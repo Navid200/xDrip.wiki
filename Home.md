@@ -3,7 +3,7 @@ The information is based on my experience as a user, and someone who helps other
 <br/>
 
 
-# Table of Contents  
+  
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
