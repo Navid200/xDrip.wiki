@@ -22,8 +22,7 @@ The information is based on my experience as a user, and someone who helps other
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
     
-[Can I use both xDrip and the Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)  
-[Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
+[Can I use both xDrip and the Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)    
 [How to hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Is my transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
@@ -40,3 +39,4 @@ The information is based on my experience as a user, and someone who helps other
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [How to update](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)  
+[Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
