@@ -8,8 +8,7 @@ The information is based on my experience as a user, and someone who helps other
 
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
-[Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)  
-[Restart G6 Sensor](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
+[Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)    
 
 <br/>  
 
@@ -18,6 +17,7 @@ The information is based on my experience as a user, and someone who helps other
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
+[How to restart a G6 sensor](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
 [What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
