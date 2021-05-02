@@ -13,6 +13,7 @@ The information is based on my experience as a user, and someone who helps other
 <br/>  
 
 ### FAQ  
+[Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)  
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
