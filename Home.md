@@ -21,10 +21,7 @@ The information is based on my experience as a user, and someone who helps other
 [How to restart a G6 sensor](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
-
-[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
-[What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+    
 [Can I use both xDrip and the Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
@@ -39,3 +36,7 @@ The information is based on my experience as a user, and someone who helps other
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [How to clear the queue](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
+
+[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
+[What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
