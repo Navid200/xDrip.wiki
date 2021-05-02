@@ -111,7 +111,3 @@ If you need to clear the queue, tap on the syringe symbol on the main screen to 
 
 A common mistake is to replace an old transmitter with a new one, stop sensor, change transmitter ID, and start sensor right away. This could result in the new transmitter never receiving the start command at the right time. The outcome is no readings after the 2-hour warm-up.  
 <br/>
-
-### Dexcom G6 Receiver
-If you have a Dexcom G6 receiver and like to use it, you have to be careful. The intelligence is in the transmitter. If you have started a sensor from the receiver, you don't need to also start it from xDrip. If you have entered the calibration code when you started the sensor from the receiver, you don't need to enter it also from xDrip.  It's best to send commands to the transmitter only from xDrip or only from the receiver to avoid the possibility of sensing redundant or contradictory commands.  
-<br/> 
