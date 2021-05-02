@@ -1,2 +1,2 @@
-The first thing not to do is to randomly tweak the settings.
+The first thing not to do is to randomly tweak the settings.  
 If you are using G5 or G6, please ensure your settings match the recommended [G5 settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings) or [G6 settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) respectively.  
