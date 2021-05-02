@@ -62,7 +62,7 @@ If there is no proper connectivity, you should not start a sensor. Neither shoul
 <br/>
 
 ### Transmitter Battery
-The battery voltage at which the transmitter fails varies considerably from transmitter to transmitter. For a G6, a Voltage B (system status page) of 270 should be fine.
+There are two voltages reported on the status page that correspond to the battery voltage.  The voltages at which the transmitter fails varies considerably from transmitter to transmitter. For a G6, a Voltage B (system status page) of 270 should be fine.  
 
 But, it's a better idea to keep an eye on this voltage. You can record the value in a spreadsheet along with the date. Later, you can create a graph showing Voltage B versus date. The value decreases over time. But, as the battery approaches end of life, the rate at which the voltage drops increases, and you can clearly see it in the graph.  
 <br/>
