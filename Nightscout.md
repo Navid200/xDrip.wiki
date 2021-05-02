@@ -8,4 +8,5 @@ In addition, you can also use Nightscout as a server for your followers.
 To set up Nightscout, you need to do a little bit of work.  There are detail instructions here:  
 [Instructions](http://nightscout.github.io/nightscout/new_user/?fbclid=IwAR0DxNdlDP0LaAb-Kyv8BlmmYJMVxTOTjFZVhOw2ToE2RfNggP9GTLw8o2M)  
 Give yourself some time to complete everything.  It's not something you can do in just 5 minutes.  
+If you run into trouble, you can ask for help in the [facebook group](https://www.facebook.com/groups/cgminthecloud).  
 It's free.  
