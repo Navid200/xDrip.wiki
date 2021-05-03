@@ -25,7 +25,7 @@ The information is based on my experience as a user, and someone who helps other
 [Can I use both xDrip and the Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)    
-[How to hard reset a transmitter](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
+[Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Is my transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [How long will my transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)        
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
