@@ -10,8 +10,10 @@ If you absolutely have to use the Dexcom receiver, again, start the sensor on th
 Although, the best course of action is to just shelve the receiver.  
 
 You cannot use both a t:slim pump and the Dexcom receiver as they use the same transmitter slot.  It's for the same reason you cannot use both xDrip and the Dexcom app to collect from the same transmitter.   
-
+<br/>
 
 |Combination  | Verdict |
 |-------------|---------|
 |xDrip + Dexcom app | No |
+|xDrip + Dexcom receiver | Yes |
+|xDrip + t:slim pump | Yes |
