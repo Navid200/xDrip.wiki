@@ -18,7 +18,7 @@ The information is based on my experience as a user, and someone who helps other
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
-[How to restart a G6 sensor](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
+[Can I restart a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
     
@@ -37,6 +37,6 @@ The information is based on my experience as a user, and someone who helps other
 [What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
-[How to update](https://github.com/Navid200/xDrip/wiki/Updates)  
+[Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
