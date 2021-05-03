@@ -17,3 +17,4 @@ You cannot use both a t:slim pump and the Dexcom receiver as they use the same t
 |xDrip + Dexcom app | No |
 |xDrip + Dexcom receiver | Yes |
 |xDrip + t:slim pump | Yes |
+|Dexcom receiver + t:slim pump | No |
