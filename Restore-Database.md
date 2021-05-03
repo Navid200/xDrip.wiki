@@ -9,7 +9,8 @@ xDrip deletes the entire existing database and then imports the new database.
 Let's say you have bought a new phone.  The best course of action is to import the database into the new phone before setting it up as a collector.  Otherwise, if you start collection on the new phone, importing the database from the old phone after will overwrite every collection the new phone has made.  The following list shows the recommended order.  
 
 1. Export the database from the old phone.  The exported database will be placed in a zip file in the xdrip folder on the old phone.  
-2. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
-3. Create an xdrip folder on the new phone and place the database file in it.  
-4. Import the database on the new phone only if you have not already starting collection on the new phone.  
-5. Set up the new phone as your new collector.  
+2. Install the same version of xDrip as you have on the old phone on the new phone for the transfer.  
+3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
+4. Create an xdrip folder on the new phone, if it doesn't exist, and place the database file in it.  
+5. Import the database on the new phone only if you have not already started collection on the new phone.  
+6. Set up the new phone as your new collector.  
