@@ -12,7 +12,7 @@ The information is based on my experience as a user, and someone who helps other
 
 <br/>  
 
-### FAQ  
+### Frequently Asked Questions  
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
