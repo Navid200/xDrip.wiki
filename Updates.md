@@ -3,5 +3,7 @@ To download the latest stable version, go [here](https://github.com/NightscoutFo
 To access the nightly builds (least tested but more recent), go to "Releases" on the same page.  
 
 To use the auto update, make sure you are on the update channel you desire first.  Go to Settings -> xDrip+ Update Settings.  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/auto_update.png)  
+
 Enable Automatic update check.  Under update channel, choose the channel you want.  Stable is tested the most.  Nightly has been released the latest.  Those are the two extremes.  
 You may need to restart.  Now, you will be notified when there is a new release in your selected channel.  
