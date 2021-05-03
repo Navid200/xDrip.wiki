@@ -20,4 +20,4 @@ You cannot use both a t:slim pump and the Dexcom receiver as they use the same t
 |Dexcom receiver + t:slim pump | No |  
 
 <br/>  
-* You can use xDrip and the Dexcom app if only one is collecting from the same transmitter.  For example, you can use xDrip as a follower of the Dexcom app.  
+*  You can use xDrip and the Dexcom app if only one is collecting from the same transmitter.  For example, you can use xDrip as a follower of the Dexcom app.  
