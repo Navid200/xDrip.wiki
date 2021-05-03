@@ -1,11 +1,15 @@
 If you have a t:slim pump, start your sensors on the pump, not on xDrip.  
 There is no need to start the same sensor also on xDrip or to enter the calibration code in xDrip.  
 The only item that needs the information is the transmitter.  
-After the warm-up period has completed, xDrip will pick up the session.  If it doesn't, tap on restart collector on the classic status page.  
+After the warm-up period has completed, xDrip will pick up the session.  If it doesn't, tap on restart collector on the classic status page.    
 
 Don't stop sensor on xDrip thinking that it would only stop xDrip.  It could stop the transmitter.  Only stop sensor from t:slim.  
 
+If you lave a iDexcom receiver and like to use at alongside xDrip, you can.  But, again, don't send redundant commands to the transmitter. 
 If you absolutely have to use the Dexcom receiver, again, start the sensor on the receiver.  Let xDrip pick up the session after warm-up.  
 Although, the best course of action is to just shelve the receiver.  
 
-You cannot use both a t:slim pump and the Dexcom receiver as they use the same transmitter slot.  It's for the same reason you cannot use both xDrip and the Dexcom app to collect from the same transmitter.  
+You cannot use both a t:slim pump and the Dexcom receiver as they use the same transmitter slot.  It's for the same reason you cannot use both xDrip and the Dexcom app to collect from the same transmitter.   
+
+
+|Combination  | 
