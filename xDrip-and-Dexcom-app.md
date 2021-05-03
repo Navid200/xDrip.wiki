@@ -2,7 +2,7 @@ You cannot use both xDrip and the Dexcom app, or the modified Dexcom app, to col
 The only way you can see results from the same transmitter simultaneously by both apps is by using xDrip as a follower.  
 <br/>
 
-|Combination  | Verdict |
+|Combination  | Resolution |
 |-------------|---------|
 |xDrip + Dexcom app | No *|
 |xDrip + Dexcom receiver | Yes |
