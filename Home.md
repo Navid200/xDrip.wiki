@@ -33,7 +33,7 @@ The information is based on my experience as a user, and someone who helps other
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
-[What if the alarm is too loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
