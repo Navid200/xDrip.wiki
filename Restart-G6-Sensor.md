@@ -1,6 +1,6 @@
 **Please read the entire page before starting.  You should not restart if you are not aware of the risks and consequences.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
 
-Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.   If your sensor has unexpectedly stopped, restarting will not resolve the underlying problem.  You should resolve any connectivity issues first.  If the value shown in front of "Last Connected", on the G5/G6 status page, goes over 5 minutes, or if there is no "Last Connected" shown, there is a connectivity issue.  
+Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.   If your sensor has unexpectedly stopped, restarting will not resolve the underlying problem.  You should resolve any connectivity issues first.  If the value shown in front of "Last Connected", on the G5/G6 status page, goes over 5 minutes, or if there is no "Last Connected" shown, there is a connectivity issue.  You don't need to restart before the sensor stops on day 10.  
 
 You can use the original calibration code for restart or you can restart in no-code mode.  The pros and cons of each are summarized in the following table as well as the consequence on a closed-loop system.  
 
