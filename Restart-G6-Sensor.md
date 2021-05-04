@@ -6,9 +6,10 @@ You can use the original calibration code for restart or you can restart in no-c
 
 |   | No-Code Mode | Original Code |  
 | - | ------------ | ------------- |  
+|Double Calibration *|Enable|Disable|
 | How | Enter 0000 as calibration code after start. | Enter original calibration code after start. |  
 | Pro  | Correct readings after warm-up | No need to calibrate once a day |  
-| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up * |  
+| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up ** |  
 | Close loop after warm-up | Right away | An extra hour for calibrations |  
 <br/>  
 
@@ -26,7 +27,11 @@ Only after the "stop sensor" note has cleared the queue should you proceed.
 
 ----
 
-\*  When we restart a G6 sensor, we fool the transmitter to think that we are starting a new sensor.  If we use the original calibration code, the transmitter thinks the sensor is on day 1 when in reality, the sensor is on day 11 if we restarted after 10 days.  The impact of the immune system on the sensor is different on day 1 versus day 11.  This discrepancy results in incorrectly high readings after warm-up.  
+\* Settings -> Less common settings -> Advanced Calibration -> Double Calibrations  
+
+----
+
+\**  When we restart a G6 sensor, we fool the transmitter to think that we are starting a new sensor.  If we use the original calibration code, the transmitter thinks the sensor is on day 1 when in reality, the sensor is on day 11 if we restarted after 10 days.  The impact of the immune system on the sensor is different on day 1 versus day 11.  This discrepancy results in incorrectly high readings after warm-up.  
 
 ----
 
