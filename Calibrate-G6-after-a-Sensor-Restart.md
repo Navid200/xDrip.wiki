@@ -3,8 +3,7 @@ Settings -> Less common settings -> Advanced Calibration -> Double Calibrations
 Enter two calibration values when the transmitter asks for them using the corresponding pop-up form.    
 
  * If you entered the original calibration code when you restarted, your readings will start after the warm up and will be significantly higher than the correct values.  Disable Settings -> Less common settings -> Advanced Calibration -> Double Calibrations.  
-   - If you make a calibration to correct the large error in one shot, you may get a confused calibration error, which stops readings and may never come back.  To avoid that, you should limit the correction to 20% of the reading.  
-You can calibrate multiple times.  But, wait 25 minutes after a calibration before calibrating again.  
+   - If you make a calibration to correct the large error in one shot, you may get a confused calibration error, which stops readings and may never come back.  To avoid that, you should limit the correction to 20% of the reading, and limit the number of calibrations to once every 25 minutes.  
 
    - To calibrate, use the initial calibration option from the top left menu.  After a restart, the option will appear after you get your third reading.  
 
