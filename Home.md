@@ -22,7 +22,7 @@ The information is based on my experience as a user, and someone who helps other
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
     
-[Can I use both xDrip and the Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
+[Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)      
 [Is my transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
