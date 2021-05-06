@@ -13,4 +13,4 @@ You may need to wait up to 5 minutes to see the listing.  If the listing is not 
 If the listing never shows up, the transmitter is not transmitting.    
 If you see the listing, report it, as well as the value beside it, to the person who asked you for the scan.  
 
-You should uninstall the scanner after you are done.  
+You can uninstall the scanner after you are done.  
