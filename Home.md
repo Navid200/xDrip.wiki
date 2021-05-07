@@ -32,6 +32,7 @@ The information is based on my experience as a user, and someone who helps other
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
+[Please report unknown firmware](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
