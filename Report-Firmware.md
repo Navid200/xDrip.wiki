@@ -1,4 +1,4 @@
-If the firmware version, on the system status page, is stated to be unknown and should be reported, search the table, on the following link, for the firmware version.  
+If the firmware version, on the system status page, is stated to be unknown and should be reported, search the table, in the following link, for the firmware version.  
 [Link](https://github.com/Navid200/xDrip/wiki/Firmware-Versions)  
 
 1. If the firmware version is listed, install the suggested xDrip release or any xDrip version released after that.  Please don't repot.   
