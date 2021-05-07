@@ -5,3 +5,4 @@ You can find the first xDrip release that recognizes a new transmitter firmware 
 |---------|-------|--------------|
 |1.0.4.15 | G5    | February 17, 2021|
 |1.0.4.14 | G5    | March 8, 2021 |
+|2.27.2.103|G6    | March 30, 2021 |
