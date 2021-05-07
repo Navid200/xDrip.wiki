@@ -42,3 +42,5 @@ The information is based on my experience as a user, and someone who helps other
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+
+___
