@@ -14,7 +14,7 @@ The information is based on my experience as a user, and someone who helps other
 
 ### Frequently Asked Questions:  
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
-[Do I need phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
+[Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
