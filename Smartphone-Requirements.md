@@ -1,5 +1,5 @@
 ### Android  
-You can use any Android phone that has Android 4.4 or above.  
+You can use any Android phone that has Android 4.4 or above.  xDrip does not run on iOS.  
 
 ### Cell service  
 You don't need cell service on the phone.  The connection to the transmitter is established through Bluetooth.  
