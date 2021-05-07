@@ -73,34 +73,6 @@ You can see "Transmitter Days" on the G5/G6 system status page. When "Transmitte
 If "Transmitter Days" is 100 or greater, you will not be able to start or restart a sensor any longer in native mode.  
 <br/>
 
-### Native Mode
-You will be using the native mode by enabling "Native Algorithm" on the Settings -> G5/G6 Debug Settings page. The transmitter converts raw values to blood glucose values and transmits those.  In native mode, xDrip shows the blood glucose values sent by the transmitter.
-
-If you walk away from your phone for a short while, when you return, on the next read cycle, the missing readings will be backfilled (up to 3 hours).
-
-The calibration graph is not relevant in native mode because it is the transmitter that does the calibration, not xDrip. You can calibrate. But, don't manipulate the calibration graph hoping for an impact.
-
-The main advantage of G6 over G5, factory calibration, exists in native mode only.
-
-Proper, and complete, operation in Native mode will cease at the end of day 99 (105 for G5) when the system status page shows 100 (106 for G5) transmitter days. Then, when the current sensor stops, to continue in Native mode, you will need to hard reset the transmitter.  
-
-The sensor will stop on day 7 for G5 and day 10 for G6 unless you enable preemptive restart.  You can only use preemptive restart with G6 if the firmware version is 1.6.5.25 or prior.  
-<br/>
-
-### Non‐Native Mode
-You will be using the non-native mode by disabling "Native Algorithm" on the Settings -> G5/G6 Debug Settings page. You have the option of disabling the Native Algorithm on G5. You can also do that with G6, in Engineering mode only, if the second character of the G6 serial number is 0 or 1.
-
-In non-native mode, xDrip receives raw values from the transmitter and converts them to blood glucose values and shows those.
-
-If there are missed readings, they will not be backfilled.
-
-The G6 factory calibration is not present in non-native mode.
-
-In non-native mode, the sensor will not stop until the user stops it.
-
-The transmitter's full functionality will not end after 100 days (or 106 days with G5).  
-<br/>
-
 ### Queue
 There will be a queue entry shown on the G5/G6 status page after you issue a command.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png)  
