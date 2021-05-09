@@ -9,7 +9,7 @@ You can use the original calibration code for restart or you can restart in no-c
 |Double Calibration *|Enable|Disable|
 | How | Enter 0000 as calibration code after start. | Enter original calibration code after start. |  
 | Pro  | Correct readings after warm-up | No need to calibrate once a day |  
-| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up ** |  
+| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up&nbsp;** |  
 | Close loop after warm-up | Right away | An extra hour for calibrations |  
 <br/>  
 
