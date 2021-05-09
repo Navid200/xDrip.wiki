@@ -15,7 +15,7 @@ If you want to use xDrip, you should ideally uninstall the Dexcom app first. If 
 <br/>
 
 ### Phone Time Accuracy
-Sync your phone clock to the network (Android Settings).  
+Sync your phone clock to the network (Android Settings -> System -> Date & Time).  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/phone_time.png)  
 If you don't, the transmitter could malfunction and it will not be easy to figure out why.  
 <br/>
