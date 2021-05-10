@@ -14,4 +14,5 @@ That sounds reasonable and simple, doesn't it?  Unfortunately, it's not that sim
 
 ### Delay  
 The blood glucose is the cause.  The interstitial fluid glucose is the effect.  The blood glucose is not always constant.  There is a delay (about 15 minutes) from when the blood glucose changes until the interstitial fluid glucose changes accordingly. This delay complicates the matter.  You can see a good description [here](https://youtu.be/o6bEJ3wko4g).  
+Therefore, you should never calibrate when the glucose is changing rapidly.  If you do, you could actually degrade accuracy instead of improving it.  
 
