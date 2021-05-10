@@ -9,3 +9,9 @@ If everything was perfect, the more calibrations we performed, the more accurate
 * The accuracy of your blood glucose meter  
 * The accuracy and sensitivity of the sensor  
 * The accuracy of the formula  
+
+That sounds reasonable and simple, doesn't it.  Unfortunately, it's not that simple.  
+
+### Delay  
+The blood glucose is the cause.  The interstitial fluid glucose is the effect.  The blood glucose is not always constant.  There is a delay (about 15 minutes) from when the blood glucose changes until the interstitial fluid glucose changes accordingly. This delay complicates the matter.  You can see a good description [here](https://youtu.be/o6bEJ3wko4g).  
+
