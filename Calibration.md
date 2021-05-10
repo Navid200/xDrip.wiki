@@ -17,4 +17,5 @@ The blood glucose is the cause.  The interstitial fluid glucose is the effect.  
 Therefore, you should never calibrate when the glucose is changing rapidly.  If you do, you could actually degrade accuracy instead of improving it.  
 
 ### Factory-calibrated CGM  
-G6 offers factory calibration.
+G6 offers factory calibration, which means the user does not need to perform calibrations anymore after entering a 4-digit calibration code when starting the sensor.  However, this is based on studies that have minimized the average error.  Some individuals may be farther from the average.  So, G6 still allows you to calibrate if you need to.  
+
