@@ -39,10 +39,12 @@ The information is based on my experience as a user, and someone who helps other
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
-[Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)  
-[Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
+[Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+
+[Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
+[Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 
 ___  
 
