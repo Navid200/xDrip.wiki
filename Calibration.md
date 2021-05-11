@@ -9,8 +9,7 @@ If everything was perfect, the more calibrations we performed, the more accurate
 * The accuracy of your blood glucose meter  
 * The accuracy and sensitivity of the sensor  
 * The accuracy of the formula  
-
-That sounds reasonable and simple, doesn't it?  Unfortunately, it's not that simple.  
+ 
 
 ### Delay  
 The blood glucose is the cause.  The interstitial fluid glucose is the effect.  The blood glucose is not always constant.  There is a delay (about 15 minutes) from when the blood glucose changes until the interstitial fluid glucose changes accordingly. This delay complicates the matter.  You can see a good description [here](https://youtu.be/o6bEJ3wko4g).  
@@ -19,3 +18,12 @@ Therefore, you should never calibrate when the glucose is changing rapidly.  If 
 
 ### Factory-calibrated CGM  
 G6 offers factory calibration, which means the user does not need to perform calibrations anymore after entering a 4-digit calibration code when starting the sensor.  However, this is based on studies that have minimized the average error.  Some individuals may be farther from the average.   G6 allows you to calibrate if you need to.  
+Regardless, it is a good idea to test with your blood glucose meter if your symptoms disagree with what the CGM shows.  
+
+### When to test your blood glucose  
+Just because you test your blood glucose with your meter doesn't mean you have to calibrate.  You should test whenever your symptoms disagree with what the CGM shows.  
+
+### When to Calibrate  
+If you use a G5, you should calibrate twice a day.  
+If you use a G6, you don't have to calibrate.  But, if you find the readings to be incorrect, you can calibrate.  
+Avoid calibrating when the glucose is changing rapidly.  Ideally, you should only calibrate when the trend is flat.  
