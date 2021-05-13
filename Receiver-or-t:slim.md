@@ -5,7 +5,7 @@ After the warm-up period has completed, xDrip will pick up the session.  If it d
 
 Don't stop sensor on xDrip thinking that it would only stop xDrip.  It will stop the sensor on the transmitter.    
 
-If you lave a Dexcom receiver and like to use at alongside xDrip, you can.  But, again, don't send redundant commands to the transmitter. 
+If you lave a Dexcom receiver and like to use it alongside xDrip, you can.  But, again, don't send redundant commands to the transmitter. 
 If you absolutely have to use the Dexcom receiver, again, start the sensor on the receiver.  Let xDrip pick up the session after warm-up.  
 Although, the best course of action is to just shelve the receiver.  
 
