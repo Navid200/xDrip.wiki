@@ -42,11 +42,11 @@ The information is based on my experience as a user, and someone who helps other
 [Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
-[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
 [Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
+[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
 ___  
 
