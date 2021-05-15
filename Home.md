@@ -34,7 +34,6 @@ The information is based on my experience as a user, and someone who helps other
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
-[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
@@ -43,6 +42,7 @@ The information is based on my experience as a user, and someone who helps other
 [Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
 [Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
