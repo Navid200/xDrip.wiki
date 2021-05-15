@@ -16,6 +16,7 @@ The information is based on my experience as a user, and someone who helps other
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
+[When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
