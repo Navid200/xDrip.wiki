@@ -28,8 +28,6 @@ The information is based on my experience as a user, and someone who helps other
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)      
-[Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
-[How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)        
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
@@ -45,6 +43,8 @@ The information is based on my experience as a user, and someone who helps other
 
 [Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
+[Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
+[How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)   
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
