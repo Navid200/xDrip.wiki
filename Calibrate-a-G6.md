@@ -15,4 +15,4 @@ The calibration will go through and accepted by the transmitter.
 
 However, you should only calibrate when the trend is flat or at least, very close to flat.  
 You should never enter a calibration that would attempt to perform a correction greater than 20% of the current reading.  For example, if the reading is 10.0, you can calibrate to 8.0 even if your blood glucose meter shows 7.0.  
-To perform multiple consecutive calibrations to achieve the required, greater correction, you need to space the consecutive calibrations by at least 20 minutes.  
+To perform multiple consecutive calibrations to achieve the required, greater, correction, you need to space the consecutive calibrations by at least 20 minutes.  
