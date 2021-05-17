@@ -1,4 +1,5 @@
 See [Calibration](https://github.com/Navid200/xDrip/wiki/Calibration) for details about what calibration is and when and why you should calibrate.  
+
 If you have a G6 whose serial number does not start with 80 or 81, when you look at the options under the top left menu, you will not find "Add Calibration".  The only calibration option you find there is "Initial Calibration".  And no matter how many times you use it, it will still show initial.  
 But, you should disable double calibration.  
 
