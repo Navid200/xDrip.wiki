@@ -12,7 +12,6 @@ Now, you can use the "Initial Calibration" option for entering calibrations.
 Every time you do that, you will see the following error message:  
 Got invalid impossible slope calibration!  
 You can ignore that error message.  
-
 The calibration will go through and accepted by the transmitter.  
 
 However, you should only calibrate when the trend is flat or at least, very close to flat.  
