@@ -8,7 +8,6 @@ Settings -> Less common settings -> Advanced Calibration -> Double Calibrations
 If you don't, when you enter a calibration, it will be replicated.  
 
 Now, you can use the "Initial Calibration" option for entering calibrations.  
-
 Every time you do that, you will see the following error message:  
 Got invalid impossible slope calibration!  
 You can ignore that error message.  
