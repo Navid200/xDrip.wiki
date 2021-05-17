@@ -28,6 +28,7 @@ The information is based on my experience as a user, and someone who helps other
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
+[Can I calibrate G6?](https://github.com/Navid200/xDrip/wiki/Calibrate-a-G6)  
 [Can I restart a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
 [Calibrate G6 after a restart](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)  
