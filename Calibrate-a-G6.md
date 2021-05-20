@@ -2,7 +2,6 @@ See [Calibration](https://github.com/Navid200/xDrip/wiki/Calibration) for detail
 
 If you have a G6 whose serial number does not start with 80 or 81, when you look at the options under the top left menu, you will not find "Add Calibration".  The only calibration option you find there is "Initial Calibration".  And no matter how many times you use it, it will still show initial.  
 You should disable double calibration in order to use "Initial Calibration" for entering a regular calibration.  
-
 To do that, disable the following.  
 Settings -> Less common settings -> Advanced Calibration -> Double Calibrations  
 If you don't, when you enter a calibration, it will be replicated.  
