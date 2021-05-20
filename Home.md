@@ -45,7 +45,7 @@ The information is based on my experience as a user, and someone who helps other
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)   
-[Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
+[Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 
