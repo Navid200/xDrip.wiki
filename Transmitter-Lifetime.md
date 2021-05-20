@@ -2,4 +2,6 @@ You can use a G5 as long as it has battery.  This is because you can hard reset 
 
 You can also hard reset a G6 if its firmware is 1.6.5.25.  That includes transmitters with the first two characters of the serial number being 80 or some of the ones with the first two characters being 81.  You can have their battery replaced.  
 
-You cannot hard reset the other G6 transmitters.  Therefore the last day you can start (or restart) a sensor on such a transmitter is when the system status page shows 99 for "Transmitter Days".
+You cannot hard reset the other G6 transmitters.  
+
+The last day you can start (or restart) a sensor on a transmitter in native mode is when the system status page shows 99 (105 for G5) for "Transmitter Days".  
