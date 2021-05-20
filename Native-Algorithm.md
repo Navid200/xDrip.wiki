@@ -14,8 +14,8 @@ A G6 can only be used in non-native mode (only 80XXXX or 81XXXX) in [engineering
 |Sensors keep going            |No      | Yes        |In native mode, only [preemptive restart](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart) <br/> will keep the sensor going. |  
 |G6 factory calibration        |Yes     |No          |  
 |Transmitter stops after <br/> 110 days (112 for G5) | Yes | No |Transmitter [hard reset](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter) will reset the <br/> number of days to 0. |  
-|Clear calibrations| No | Yes | * |  
 | Relevant Calibration Graph | No | Yes | * |  
+|Clear calibrations| No | Yes | * |  
 
 
 ***
