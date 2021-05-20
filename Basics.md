@@ -67,12 +67,6 @@ There are two voltages reported on the status page that correspond to the batter
 But, it's a better idea to keep an eye on this voltage. You can record the value in a spreadsheet along with the date. Later, you can create a graph showing Voltage B versus date. The value decreases over time. But, as the battery approaches end of life, the rate at which the voltage drops increases, and you can clearly see it in the graph.  
 <br/>
 
-### G6 Transmitter end of life
-You can see "Transmitter Days" on the G5/G6 system status page. When "Transmitter Days" is 99, it's your last chance to start (or restart) a sensor. Such a sensor will continue to work for 10 days. If the second character of your G6 serial number is a letter (or if it is 1 and the firmware version is 1.6.5.27) , you will not be able to hard reset the transmitter to reset the number of days to 0.
-
-If "Transmitter Days" is 100 or greater, you will not be able to start or restart a sensor any longer in native mode.  
-<br/>
-
 ### Queue
 There will be a queue entry shown on the G5/G6 status page after you issue a command.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png)  
