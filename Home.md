@@ -1,7 +1,6 @@
 # xDrip+ Support
 
-This is not an alternative to xDrip+.  I support xDrip+.  
-I always call it xDrip.  But, I mean xDrip+.    
+This is not an alternative to xDrip+.  I support xDrip+ (xDrip).  
 
 You need the advice of a competent medical professional (endocrinologist) to control your diabetes.  This page does not provide that.  There is no medical advice here.  
 
