@@ -19,7 +19,6 @@ The information is based on my experience as a user, and someone who helps other
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
-[Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
     
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
@@ -40,6 +39,7 @@ The information is based on my experience as a user, and someone who helps other
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+[Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 
 [Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
