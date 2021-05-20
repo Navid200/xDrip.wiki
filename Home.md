@@ -10,9 +10,6 @@ The instructions and guides are based on my experience as a user, and someone wh
 
   
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
- 
-
-<br/>  
 
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
