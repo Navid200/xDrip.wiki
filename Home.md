@@ -27,7 +27,6 @@ The information is based on my experience as a user, and someone who helps other
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)      
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
-[What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I calibrate G6?](https://github.com/Navid200/xDrip/wiki/Calibrate-a-G6)  
 [Can I restart a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
 [Remove a G6 transmitter from sensor](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor)  
@@ -39,6 +38,7 @@ The information is based on my experience as a user, and someone who helps other
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
+[What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 
