@@ -6,7 +6,6 @@ The information is based on my experience as a user, and someone who helps other
   
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 
-[G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
 [Starting a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)    
 
 <br/>  
@@ -15,6 +14,7 @@ The information is based on my experience as a user, and someone who helps other
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
+[G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
