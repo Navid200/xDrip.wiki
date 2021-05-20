@@ -10,7 +10,6 @@ The information is based on my experience as a user, and someone who helps other
 
 <br/>  
 
-### Frequently Asked Questions:  
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
