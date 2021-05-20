@@ -1,6 +1,7 @@
 # xDrip+ Support
 
-This is not an alternative to xDrip.  I support xDrip.  
+This is not an alternative to xDrip+.  I support xDrip+.  
+I always call it xDrip.  But, I mean xDrip+.  
 
 The instructions and guides are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip.  There is no medical advice here.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
