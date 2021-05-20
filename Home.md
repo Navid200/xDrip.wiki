@@ -34,7 +34,7 @@ The information is based on my experience as a user, and someone who helps other
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
-[Can I update?](https://github.com/Navid200/xDrip/wiki/Updates)  
+[Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
