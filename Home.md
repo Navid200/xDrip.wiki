@@ -25,7 +25,6 @@ The information is based on my experience as a user, and someone who helps other
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
-[Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)      
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [Can I calibrate G6?](https://github.com/Navid200/xDrip/wiki/Calibrate-a-G6)  
 [Can I restart a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
@@ -48,6 +47,7 @@ The information is based on my experience as a user, and someone who helps other
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)   
 [Gel on the transmitter](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
+[Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 
 ___  
 
