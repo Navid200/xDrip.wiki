@@ -43,6 +43,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+[Can I use xDrip for a sensor started already?](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 
 [Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
