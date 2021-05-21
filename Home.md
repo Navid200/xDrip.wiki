@@ -45,7 +45,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 
-[Can I follow more than 1?](https://github.com/Navid200/xDrip/wiki/Variants)  
+[Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)   
