@@ -2,7 +2,7 @@ The transmitter is only active once every 5 minutes for a very short period of t
 
 When you issue a command, from xDrip, the command enters a queue and waits for the next connectivity slot.  The main commands are "Start Sensor", "Stop Sensor" and "Calibrate".  
 If there is an item in the queue, you can see the queue on the G5/G6 status page.  
-https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png)  
 
 As long as you can see an item in the queue, the transmitter has not received the corresponding command.  Therefore, you should not issue another command.  
 But, more importantly, you should not issue a command if there is no proper connectivity with the transmitter.  
