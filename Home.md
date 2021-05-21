@@ -53,6 +53,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
+[Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
 
 ___  
 
