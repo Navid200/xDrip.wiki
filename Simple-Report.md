@@ -1,7 +1,7 @@
 In xDrip, tap on Statistics from the top left menu button. You can swipe left or right to access a total of 3 pages. The first and the last pages are the ones you need.  
 At the top, tap on 90D for the past 90 days. Tap on share from the top right menu. Select your email client and email it to yourself. Go to the other page and email that one to yourself as well.  
 
-Alternatively, you can create the two images from Nightscout.  
+Alternatively, you can create the two images from [Nightscout](https://github.com/Navid200/xDrip/wiki/Nightscout).  
 
 Create a document using your favorite word processor. On the first page, enter your name, contact details, date, and doctor's name.  
 Enter the names of your insulins and how much you take from each.  
@@ -13,4 +13,4 @@ Now print this document into a PDF file.
 You can provide this as your report to your Endocrinologist.  
 
 This only works if you have been using xDrip consistently for the past 3 months on the same device.  
-Otherwise, the data in xDrip may not cover all your readings from the past 3 months. In which case, you need to first gather all the data in one database. Nightscout is one option.
+Otherwise, the data in xDrip may not cover all your readings from the past 3 months. In which case, you need to first gather all the data in one database. [Nightscout](https://github.com/Navid200/xDrip/wiki/Nightscout) is one option.
