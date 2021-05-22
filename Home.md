@@ -38,7 +38,7 @@ The instructions and guides here are based on my experience as a user, and someo
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[What if I cannot hear the alarm?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
