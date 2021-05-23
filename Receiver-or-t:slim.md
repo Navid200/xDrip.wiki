@@ -19,5 +19,10 @@ You cannot use both a t:slim pump and the Dexcom receiver as they use the same t
 |xDrip + t:slim pump | Yes |
 |Dexcom receiver + t:slim pump | No |  
 
+
+Use the following settings depending on which transmitter you have:
+[G5](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
+[G6](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
+
 <br/>  
 *    You can use xDrip and the Dexcom app if only one is collecting from the same transmitter.  For example, you can use xDrip as a follower of the Dexcom app.  
