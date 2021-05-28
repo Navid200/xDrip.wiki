@@ -1,6 +1,6 @@
 You can use a G5 as long as it has battery.  This is because you can [hard reset](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter) a G5.  
 
-You can also hard reset a G6 if its firmware is 1.6.5.25.  That includes transmitters with the first two characters of the serial number being 80 or some of the ones with the first two characters being 81.  
+You can also [hard reset](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter) a G6 if its firmware is 1.6.5.25.  That includes transmitters with the first two characters of the serial number being 80 or some of the ones with the first two characters being 81.  
 
 You cannot hard reset the other G6 transmitters.  
 
