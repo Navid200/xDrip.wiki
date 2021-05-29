@@ -1,4 +1,4 @@
-If the phone issues a pair request and you approve it and it pops up again in 5 minutes and goes on and on, you have an old version of xDrip.  
+If the phone issues a pair request and you approve it and it pops up again in 5 minutes, and this keeps going on and on, you have an old version of xDrip.  
 You should update xDrip to the [March 8, 2021](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.08) release.  That will stop the frequent pair requests.   
 Use a web browser, like Chrome, to access.  Download the file with the apk suffix under "Assets".  
 Just install over.  No need to uninstall first.  Verify installation by checking the version, including date, shown at the top of the classic status page.  
