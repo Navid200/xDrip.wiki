@@ -3,9 +3,8 @@ You should update xDrip to the [March 8, 2021](https://github.com/NightscoutFoun
 Use a web browser, like Chrome, to access.  Download the file with the apk suffix under "Assets".  
 Just install over.  No need to uninstall first.  Verify installation by checking the version, including date, shown at the top of the classic status page.  
 
+xDrip needed to change how it handled Android 10 and 11 in order to address this issue.  As a result, you may have connectivity issues after the update.  
 If after you update, you experience connectivity issues, you should verify your xDrip and Android settings.  
 
 [G5](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings) settings  
 [G6](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) settings  
- 
-
