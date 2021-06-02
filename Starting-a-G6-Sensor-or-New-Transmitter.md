@@ -17,10 +17,11 @@ If you are coming from G5, or another CGM, you need to get used to factory calib
 
 4.  Is there a "Start G6 Sensor" stuck in the queue on the G5/G6 status page?
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/queue-stuck.png)  
-If yes, [clear the queue](https://github.com/Navid200/xDrip/wiki/Clear-Queue).    
+If yes, [clear the queue](https://github.com/Navid200/xDrip/wiki/Clear-Queue).      
 
-5.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  
-If you are replacing the sensor, do it now.  If there is bleeding, use Q-tips to absorb the blood.  Keep doing that, and don't allow any blood to get to the contacts, until bleeding stops.    
+5.  If "Start Sensor" isn't available, under the top left menu from the main screen, tap on "Stop Sensor". On the stop sensor page, tap on "STOP SENSOR".  Wait 5 minutes.    
+If you are replacing the sensor, using your current transmitter, remove the transmitter from the old sensor.  The transmitter needs to be outside sensors for at least 10 minutes.
+If there is bleeding, after inserting the new sensor, use Q-tips to absorb the blood.  Keep doing that, and don't allow any blood to get to the contacts, until bleeding stops.    
 
 6.  If you are starting a new transmitter, enter the new transmitter serial number on the transmitter ID page: &nbsp; Settings&nbsp;&#8209;>&nbsp;Dexcom&nbsp;Transmitter&nbsp;ID.     
 
