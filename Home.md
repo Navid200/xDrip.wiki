@@ -59,3 +59,5 @@ The instructions and guides here are based on my experience as a user, and someo
 ___  
 
 [Recent Dexcom Transmitter Firmware releases](https://github.com/Navid200/xDrip/wiki/Firmware-Versions)  
+
+[Search](https://github.com/Navid200/xDrip/search?q=Help&type=Wikis)
