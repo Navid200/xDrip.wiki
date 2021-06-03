@@ -28,7 +28,7 @@ If there is bleeding, after inserting the new sensor, use Q-tips to absorb the b
 7.  Clean the transmitter contacts using rubbing alcohol.  Wait for it (10 seconds) to dry.  Snap the transmitter into the sensor.  
 
 8.  Monitor the G5/G6 system status page. Every 5 minutes, a read cycle completes.  If you are starting a new transmitter, be patient and wait for the battery voltages to be populated.  It may take up to half an hour.  
-One of the very important entries on the page is "Last Connected". The value in front of it represents when the last read was performed. The value gradually increases but just before reaching 5 minutes, it should roll back to 0. This cycle is supposed to repeat once every 5 minutes. If the "last connected" value grows greater than 5 minutes, or if it does not exist, you don't have proper connectivity. In that case, don't proceed before figuring out why. Perhaps, your settings are incorrect.  
+If you don't have [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity), don't proceed before figuring out why. Perhaps, your settings are incorrect.  
 
 9.   Only after establishing proper connectivity, and only if you have waited for the queue to clear, should you start sensor.  For example, if you have stopped (previous) sensor, wait until you see "Stopped" on the G5/G6 status page.  
 Carefully, enter the 4-digit calibration code from the sensor adhesive cover when asked. Keep the code if you intend to restart the sensor. In 2 hours, your readings will start with no need for initial calibrations.  
