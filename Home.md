@@ -19,6 +19,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
 [How to start a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)   
+[Is there proper connectivity?](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
