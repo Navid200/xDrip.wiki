@@ -25,6 +25,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
+[Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
     
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
