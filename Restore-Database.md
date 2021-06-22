@@ -2,7 +2,7 @@ A better repository for your readings is [Nightscout](https://github.com/Navid20
 But, if you like to have your previous readings on your phone also, this is about how you should do it.    
 
 Do you need to load an xDrip database?  Be very careful.
-Currently, xDrip cannot _import_ a database.  It has a database import function.  But, what it really does is to replace the existing database with the one being imported.
+Currently, xDrip cannot _import_ a database.  It has a database import function (recently, renamed to restore).  But, what it really does is to replace the existing database with the one being imported.
 The word _import_ may imply that the existing database will only be overwritten when there is data in the imported file, but, where there is no data in the imported file, the existing data will be maintained.  Unfortunately, that's not what xDrip does.
 xDrip deletes the entire existing database and then imports the new database.  
 
