@@ -60,9 +60,3 @@ When there is a connectivity issue, this value will grow beyond 5 minutes, or th
 
 If there is no proper connectivity, you should not start a sensor. Neither should you attempt to perform a hard reset, calibrate, or stop sensor. You need to first solve the connectivity issue. Most likely, your xDrip settings are incorrect.  
 <br/>
-
-### Transmitter Battery
-There are two voltages reported on the status page that correspond to the battery voltage.  The voltages at which the transmitter fails varies considerably from transmitter to transmitter. For a G6, a Voltage B (system status page) of 280 should be fine.  
-
-But, it's a better idea to keep an eye on this voltage. You can record the value in a spreadsheet along with the date. Later, you can create a graph showing Voltage B versus date. The value decreases over time. But, as the battery approaches end of life, the rate at which the voltage drops increases, and you can clearly see it in the graph.  
-<br/>
