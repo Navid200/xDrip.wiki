@@ -30,6 +30,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
+[How good is the battery?](https://github.com/Navid200/xDrip/wiki/Battery-condition)  
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
 [Can I calibrate G6?](https://github.com/Navid200/xDrip/wiki/Calibrate-a-G6)  
 [Can I restart a G6 sensor?](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor)  
