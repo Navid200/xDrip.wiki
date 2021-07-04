@@ -16,6 +16,8 @@ Enable Samsung workarounds even if your phone is not Samsung.
 
 * Restart the phone.  
 
+<br/>
+
 If your phone is Galaxy S21, and after following all the recommendations on this page, still experience frequent disconnects, disable "Allow OB1 unbonding". This is a work-around for an issue that will eventually be closed.
 
 
