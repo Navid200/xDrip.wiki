@@ -5,5 +5,5 @@ To access the nightly builds (least tested but more recent), go to "Releases" on
 To use the auto update, make sure you are on the update channel you desire first.  Go to Settings -> xDrip+ Update Settings.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/auto_update.png)  
 
-Enable Automatic update check.  Under update channel, choose the channel you want.  Stable is tested the most.  Nightly has been released the latest.  Those are the two extremes.  You need to choose alpha in order to see the nightly option.  
+Enable Automatic update check.  Under update channel, choose the channel you want.  Stable has been tested the most.  Nightly has been released the latest and tested the least.  Those are the two extremes.  You need to choose alpha in order to see the nightly option.  
 You may need to restart.  Now, you will be notified when there is a new release in your selected channel.  
