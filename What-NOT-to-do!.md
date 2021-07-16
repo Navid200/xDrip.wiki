@@ -7,7 +7,7 @@ When you first establish connectivity to a transmitter, it will take a few read 
 
 **Don't start a sensor unless ...**
 Before you start a sensor, the transmitter must have been outside a sensor for at least 10 minutes.  Otherwise, the transmitter will conclude that you are attempting to restart and will fail.  
-A mistake some make is to place a new sensor on with the previous sensor still running.  Then, they stop the old sensor, remove the transmitter and snap it into the new sensor, right away, and start.  Even though the sensor is a new sensor, since the transmitter has not been kept out of both sensors for at least 10 minutes, the transmitter will stop the new sensor and issue an error.  
+A mistake some make with G6 is to place a new sensor on with the previous sensor still running.  Then, they stop the old sensor, remove the transmitter and snap it into the new sensor, right away, and start.  Even though the sensor is a new sensor, since the transmitter has not been kept out of both sensors for at least 10 minutes, the transmitter will stop the new sensor and issue an error.  
 
 **Don't restart** a sensor unless you accept responsibility for the possible consequences.  The manufacturer does not approve of restarting sensors.  You need to read all the [details and consequences of a restart](https://github.com/Navid200/xDrip/wiki/Restart-G6-Sensor) and accept responsibility.  I don't encourage anyone to restart sensors, or anything else the manufacturer does not approve.  
 
