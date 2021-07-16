@@ -1,7 +1,7 @@
-**Don't change the transmitter ID** until you intend to use it.  
-As soon as you establish connectivity to a new transmitter, even if you don't start a sensor, the counter starts counting the number of days.  Since the number of days you can use a transmitter is limited, don't connect unless you intend to start use the transmitter.  
+**Don't change the transmitter ID until you intend to use it**  
+As soon as you establish connectivity to a new transmitter, even if you don't start a sensor, the counter starts counting the number of days.  Since the number of days you can use a transmitter is limited, don't connect unless you intend to start using the transmitter.  
 
-**Don't start a sensor before ...**  
+**Don't start a sensor, on a new transmitter, before ...**  
 Only start a sensor after you have established [connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity), and can see the voltages reported on the system status page.  
 When you first establish connectivity to a transmitter, it will take a few read cycles for everything to be properly synced.  You can start a sensor right away.  You shouldn't!  You should wait until the voltages are shown on the system status page.  
 
