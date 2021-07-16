@@ -13,3 +13,7 @@ A mistake some make with G6 is to place a new sensor on with the previous sensor
 
 **Don't use a Nightly build** unless are aware of the consequences.  
 A Nightly build is released to offer a new development to the users.  However, a Nightly build could result in unexpected behavior as it has not been tested in detail.  There is no way the developers can test all devices that are available in the market.  So, the consequence of using a Nightly is taking the chance of experiencing an unexpected behavior.  
+
+**Don't open an issue when you experience a problem**  
+Please don't open an issue, on Github, by default as the first step when you run into a problem.  
+Please post on [facebook](https://www.facebook.com/groups/xDripG5) and/or [Gitter](https://gitter.im/jamorham/xDrip-plus) to communicate with the user community first.  They have a wealth of knowledge about how to use xDrip.  Developers frequent those channels as well.  Please only open an issue when/after developers tell you to do so.  
