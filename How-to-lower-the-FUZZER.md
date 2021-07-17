@@ -4,7 +4,7 @@ The FUZZER is a constant currently set to 2.5 minutes.  The time value for a rea
 
 Unfortunately, this has a side effect.  Occasionally, the local timing of a transmitter is such that the size of the fractional part of the divisor is very close to 1.  Then, a slight variation in timing of a reading will result in moving only that reading to the next bin.  You can see this side effect reported as an issue [here](https://github.com/NightscoutFoundation/xDrip/issues/1537).  
 
-To remedy this side effect, we have added an option that let's you reduce the size of the constant from 2.5 minutes to 37.5 seconds.  This does not eliminate the side effect.  In fact, it increases the probability of it happening.  However, it significantly reduces the visual distortion of the points in the graph.  
+To remedy this side effect, we have added an option (starting with [this](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.07.17) release) that let's you reduce the size of the constant from 2.5 minutes to 37.5 seconds.  This does not eliminate the side effect.  In fact, it increases the probability of it happening.  However, it significantly reduces the visual distortion of the points in the graph.  
 
 This reduction may have an unintended impact on the forecast low alert.  We need to test this before it is released permanently.  So, for now, you can only use this, reduced FUZZER, in engineering mode.  
 
