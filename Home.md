@@ -59,6 +59,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
+[How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  
 
 ___  
 
