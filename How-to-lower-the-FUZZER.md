@@ -17,4 +17,4 @@ If you experience any change of behavior in the predicted low alert, please repo
 https://www.facebook.com/groups/xDripG5  
 https://gitter.im/jamorham/xDrip-plus  
 
-To reset the FUZZER back to the original value, either disable the setting or engineering mode and restart the phone.  
+To reset the FUZZER back to the original value, either disable the setting or engineering mode, and restart the phone.  
