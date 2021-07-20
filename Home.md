@@ -10,7 +10,7 @@ The instructions and guides here are based on my experience as a user, and someo
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
 <br/>
 
-[What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do!)  
+[What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do)  
   
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 
