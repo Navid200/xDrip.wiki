@@ -18,4 +18,4 @@ A Nightly build is released to offer a new development to the users.  However, a
 Please don't open an issue, on Github, by default as the first step when you run into a problem.  
 Please post on [facebook](https://www.facebook.com/groups/xDripG5) and/or [Gitter](https://gitter.im/jamorham/xDrip-plus) to communicate with the user community first.  They have a wealth of knowledge about how to use xDrip.  Developers frequent those channels as well.  Please only open an issue when/after developers tell you to do so.  
 
-**Don't post a request for help without providing the** [required detail](https://github.com/Navid200/xDrip/wiki/No-Readings)  
+**Don't post a request for help without providing the** [required details](https://github.com/Navid200/xDrip/wiki/No-Readings)  
