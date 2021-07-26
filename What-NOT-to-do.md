@@ -5,7 +5,7 @@ As soon as you establish connectivity to a new transmitter, even if you don't st
 Only start a sensor after you have established [connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity), and can see the voltages reported on the system status page.  
 When you first establish connectivity to a transmitter, it will take a few read cycles for everything to be properly synced.  You can start a sensor right away.  You shouldn't!  You should wait until the voltages are shown on the system status page.  
 
-**Don't start a sensor unless ...**  
+**Don't start a G6 sensor unless ...**  
 Before you start a sensor, the transmitter must have been outside a sensor for at least 10 minutes.  Otherwise, the transmitter will conclude that you are attempting to restart and will fail.  
 A mistake some make with G6 is to place a new sensor on with the previous sensor still running.  Then, they stop the old sensor, remove the transmitter and snap it into the new sensor, right away, and start.  Even though the sensor is a new sensor, since the transmitter has not been kept out of both sensors for at least 10 minutes, the transmitter will stop the new sensor and issue an error.  
 
