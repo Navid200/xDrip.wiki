@@ -28,7 +28,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
     
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
-[Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver-or-t:slim)  
+[Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver,-or-t:slim,-and-xDrip)  
 [How strong is the transmitter signal?](https://github.com/Navid200/xDrip/wiki/Bluetooth-Scanner)  
 [How good is the battery?](https://github.com/Navid200/xDrip/wiki/Battery-condition)  
 [What is preemptive restart?](https://github.com/Navid200/xDrip/wiki/Preemptive-Restart)  
