@@ -4,7 +4,7 @@ The first post is very important.  Keep it as short as possible.  But, ensure to
 * The first 2 characters of the transmitter serial number  
 * Phone brand and model  
 * Android version  
-* xDrip release  
+* xDrip release, or a snapshot of the classic status page    
 * Sensor age  
 * A snapshot of the G5/G6 system status page - If you blackout the serial number, please leave the first two characters visible.
 
