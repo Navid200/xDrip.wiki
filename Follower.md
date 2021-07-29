@@ -17,6 +17,6 @@ This requires Nightscout to be [set up](https://github.com/Navid200/xDrip/wiki/N
 After a Nightscout account has been created and set up, enter the required [settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings) so that the master starts uploading to Nightscout.  
 
 On the follower, tap on Settings -> Hardware Data Source -> Nightscout Follower.  
-Tap on Settings -> Nightscout Follow URL, and enter 
+Tap on Settings -> Nightscout Follow URL, and enter https://userID.herokuapp.com, where userID is the master Nightscout user ID.  
 
 3. Dex Share Follower   
