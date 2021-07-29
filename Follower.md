@@ -1,0 +1,22 @@
+If you need to follow someone, you have several options.
+
+#### 1. xDrip Sync Follower
+This is easy to set up.  But, it relies on Google.  
+
+On master, go to Settings -> xDrip+ Sync settings, and tap on "Be master for followers".  
+Disable "Allow follower actions".  Otherwise, the follower will be able to stop the sensor on master.  
+Tap on Settings -> Show Settings QR codes.  
+Tap on xDrip plus security key settings only.  
+
+On the follower, tap on Settings -> Auto configure.  
+Scan the QR code shown on the master screen.  This will change all the settings, on the follower, to follow the master.  
+
+
+#### 2. Nightscout Follower  
+This requires Nightscout to be [set up](https://github.com/Navid200/xDrip/wiki/Nightscout) for the master.  
+After a Nightscout account has been created and set up, enter the required [settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings) so that the master starts uploading to Nightscout.  
+
+On the follower, tap on Settings -> Hardware Data Source -> Nightscout Follower.  
+Tap on Settings -> Nightscout Follow URL, and enter 
+
+3. Dex Share Follower   
