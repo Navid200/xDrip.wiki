@@ -2,7 +2,6 @@ If you need to follow someone, you have several options.
 
 #### 1. xDrip Sync Follower
 This is easy to set up.  But, it relies on Google.  
-
 On master, go to Settings -> xDrip+ Sync settings, and tap on "Be master for followers".  
 Disable "Allow follower actions".  Otherwise, the follower will be able to stop the sensor on master.  
 Tap on Settings -> Show Settings QR codes.  
