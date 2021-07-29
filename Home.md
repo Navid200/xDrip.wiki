@@ -50,6 +50,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I use xDrip for a sensor started already?](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 
+[How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
 [Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
