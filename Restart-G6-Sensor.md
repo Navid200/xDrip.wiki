@@ -4,16 +4,7 @@ If the first two characters of the transmitter serial number are 80, or if they 
 
 Ensure xDrip [settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) are correct first.   If your sensor has unexpectedly stopped, restarting will not resolve the underlying problem.  You should resolve any connectivity issues first and verify that you have [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity).  You don't need to restart before the sensor stops on day 10.  
 
-You can use the original calibration code for restart or you can restart in no-code mode.  The pros and cons of each are summarized in the following table as well as the consequence on a closed-loop system.  
-
-|   | No-Code Mode | Original Code |  
-| - | ------------ | ------------- |  
-|Double Calibration *|Enable|Disable|
-| How | Enter 0000 as calibration code after start. | Enter original calibration code after start. |  
-| Pro  | Correct readings after warm-up | No need to calibrate once a day |  
-| Con  | Calibrate once a day (more first 2 days) | Considerably incorrect (high) readings after warm-up&nbsp;** |  
-| Close loop after warm-up | Right away | An extra hour for calibrations |  
-<br/>  
+You can use the original calibration code for restart or you can restart in no-code mode.  But, there are many reports of malfunction in attempting to restart in no-code mode.  So, my recommended approach is to use the original calibration code as described below.   
 
  
 1. Tap on stop sensor (top left menu). Tap on "STOP SENSOR".  You should do this even if the sensor has already stopped if the "start sensor" option is not available. Wait 5 minutes.  If day 10 has ended and the sensor has already stopped, and the "Start Sensor" option is already available under the top left menu, you can skip step 1.  
@@ -22,18 +13,14 @@ You can use the original calibration code for restart or you can restart in no-c
 After you stopped sensor, there would be "stop sensor" in a queue item on the G5/G6 status page. The queue would clear in about 10 to 15 minutes. Then, you would see Sensor: Stopped on the G5/G6 status page. If you had a sensor start failed message, you may still see that message instead.
 Only after the "stop sensor" note has cleared the queue should you proceed.  
 4. Snap the transmitter back into the sensor.  
-5. Start Sensor.  Enter 0000 code for no-code mode, or the original code otherwise.  See table above for pros and cons.    
-6. After the 2-hour warm-up, you will need to calibrate.  In case of the original code option, you should calibrate in small steps to avoid a confused calibration error ([see how](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)).  
+5. Start Sensor.  Enter the original calibration code when asked.      
+6. After the 2-hour warm-up, your readings will be significantly high in error (*).  You will need to calibrate.  You should calibrate in small steps to avoid a confused calibration error ([see how](https://github.com/Navid200/xDrip/wiki/Calibrate-G6-after-a-Sensor-Restart)).  
 
 <br/>  
 
 ----
 
-\* Settings -> Less common settings -> Advanced Calibration -> Double Calibrations  
-
-----
-
-\**  When we restart a G6 sensor, we fool the transmitter to think that we are starting a new sensor.  If we use the original calibration code, the transmitter thinks the sensor is on day 1 when in reality, the sensor is on day 11 if we restarted after 10 days.  The impact of the immune system on the sensor is different on day 1 versus day 11.  This discrepancy results in incorrectly high readings after warm-up.  
+\*  When we restart a G6 sensor, we fool the transmitter to think that we are starting a new sensor.  If we use the original calibration code, the transmitter thinks the sensor is on day 1 when in reality, the sensor is on day 11 if we restarted after 10 days.  The impact of the immune system on the sensor is different on day 1 versus day 11.  This discrepancy results in incorrectly high readings after warm-up.  
 
 ----
 
