@@ -1,4 +1,4 @@
-**Please read the entire page before starting.  You should not restart if you are not aware of the risks and consequences.  If you use the original code, your readings will be significantly high in error after warm-up possibly leading to hypoglycemia.**    
+**Please read the entire page before starting.  You should not restart if you are not aware of the risks and consequences.  Your readings will be significantly high in error after warm-up possibly leading to hypoglycemia specially if you have an active loop.**    
 
 If the first two characters of the transmitter serial number are 80, or if they are 81 and the firmware version is 1.6.5.25, you can use preemptive restart.  Then, you will not need to follow these instructions to restart.  Preemptive restart will automatically restart the sensor and you will not need to do anything.  
 
