@@ -7,3 +7,6 @@ xDrip needed to change how it handled Android 10 and 11 in order to address this
 
 [G5](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings) settings  
 [G6](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings) settings  
+
+And these are the suggested basic troubleshooting steps if needed after that:
+[Link](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
