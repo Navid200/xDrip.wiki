@@ -40,7 +40,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
 
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
-[Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
 [Can I use xDrip for a sensor started already?](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
@@ -49,6 +48,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 
+[Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
