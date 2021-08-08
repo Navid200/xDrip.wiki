@@ -39,8 +39,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [What is Transmitter Queue?](https://github.com/Navid200/xDrip/wiki/Queue)  
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
 
-[Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
@@ -50,6 +48,8 @@ The instructions and guides here are based on my experience as a user, and someo
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 
+[Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
