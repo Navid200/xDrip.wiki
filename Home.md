@@ -49,6 +49,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I use xDrip for a sensor started already?](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
+[Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
@@ -56,7 +57,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
-[Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
