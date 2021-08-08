@@ -10,11 +10,9 @@ The instructions and guides here are based on my experience as a user, and someo
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
 <br/>
 
-  
-[Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
-
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
+[Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
 [How to start a G6 Sensor or new Transmitter](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)   
