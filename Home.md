@@ -48,6 +48,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
+[How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
@@ -55,7 +56,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
 [Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Is there an easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
-[How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
 [Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
