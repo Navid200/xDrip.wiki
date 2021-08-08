@@ -10,7 +10,6 @@ The instructions and guides here are based on my experience as a user, and someo
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
 <br/>
 
-[What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do)  
   
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 
@@ -26,6 +25,8 @@ The instructions and guides here are based on my experience as a user, and someo
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
+
+[What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do)  
     
 [Can I use both xDrip and Dexcom app?](https://github.com/Navid200/xDrip/wiki/xDrip-and-Dexcom-app)    
 [Can xDrip coexist with t:slim or receiver?](https://github.com/Navid200/xDrip/wiki/Receiver,-or-t:slim,-and-xDrip)  
