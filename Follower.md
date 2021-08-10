@@ -2,8 +2,7 @@ There are several options for following someone's readings.
 <br/>
 
 #### 1. xDrip Sync Follower
-This is easy to set up.  But, it relies on Google.  And, by default, the follower can stop the sensor!  To not allow the follower to stop sensor on master, you need to disable Settings -> xDrip+ Sync settings -> Accept follower actions.  
-
+This is easy to set up.  But, it relies on Google.  
 On master, go to Settings -> xDrip+ Sync settings, and tap on "Be master for followers".  
 Disable "Allow follower actions".  Otherwise, the follower will be able to stop the sensor on master.  
 Tap on Settings -> Show Settings QR codes.  
