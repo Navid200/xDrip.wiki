@@ -1,5 +1,5 @@
 A better repository for your readings is [Nightscout](https://github.com/Navid200/xDrip/wiki/Nightscout).  Because it is independent of your phone, which you may replace or lose.  You can use Nightscout to access previous readings and perform statistical analyses and use them for creating reports.  
-But, if you like to have your previous readings on your phone also, this is about how you should do it.    
+But, if you like to have your previous readings on your new phone also, this is about how you should do it.    
 
 Do you need to load an xDrip database?  Be very careful.
 Currently, xDrip cannot _import_ a database.  It has a database import function (recently, renamed to restore).  But, what it really does is to replace the existing database with the one being imported.
