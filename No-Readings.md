@@ -1,6 +1,7 @@
 If you have followed all the instructions but, have no readings, post on [facebook](https://www.facebook.com/groups/xDripG5) or in the [Gitter room](https://gitter.im/jamorham/xDrip-plus) or in the [xDrip Discussions](https://github.com/Navid200/xDrip/discussions).  The advantage of the facebook group or xDrip Discussions is that it will be much easier to find your thread and every response to it.  
 
 The first post is very important.  Keep it as short as possible.  But, ensure to include the following:  
+* Is xDrip the collector, and what is if not?
 * The first 2 characters of the transmitter serial number  
 * Phone brand and model  
 * Android version  
