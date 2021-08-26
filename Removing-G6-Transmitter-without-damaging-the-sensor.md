@@ -14,6 +14,7 @@ Use scissors to cut the section highlighted in the following figure from the top
 
 Use sharp scissors to round the two corners.  Now, we have our tool.  Please keep away from children, or pets, as this is small and can be a choking hazard.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut-tool-2.png)  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cut_tool.png)  
 
 The following figure shows an image of the transmitter snapped into the sensor.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-in-sensor.png)  
