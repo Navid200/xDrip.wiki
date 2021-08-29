@@ -25,7 +25,7 @@ If there is bleeding, after inserting the new sensor, use Q-tips to absorb the b
 
 6.  If you are starting a new transmitter, enter the new transmitter serial number on the transmitter ID page: &nbsp; Settings&nbsp;&#8209;>&nbsp;Dexcom&nbsp;Transmitter&nbsp;ID.     
 
-7.  Clean the transmitter contacts using rubbing alcohol.  Wait for it (10 seconds) to dry.  Snap the transmitter into the sensor.  
+7.  Clean the transmitter contacts (not if you are restarting sensor) using rubbing alcohol.  Wait for it (10 seconds) to dry.  Snap the transmitter into the sensor.  
 
 8.  Monitor the G5/G6 system status page. Every 5 minutes, a read cycle completes.  If you are starting a new transmitter, be patient and wait for the battery voltages to be populated.  It may take up to half an hour.  
 If you don't have [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity), don't proceed before figuring out why. Perhaps, your settings are incorrect.  
