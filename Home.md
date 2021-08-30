@@ -58,6 +58,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
-[Transfer readings from another phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
+[Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
 <!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->
