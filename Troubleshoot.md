@@ -11,4 +11,8 @@ The G5/G6 status page gives you most of the information you need about how your 
 
 Is there [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)?  If not, if you don't see "scanning" on the G5/G6 status page, you should tap on "Restart Collector" on the classic status page.  You may need to approve a pair request, which may come up any time up to 5 minutes after tapping on restart collector.  
 
+**Intermittent connectivity**  
+If you follow all of the above and have readings, but, have intermittent connectivity, go to the logs, enable all categories and search (magnifying glass symbol) for "marked as bonded but we are being asked" without the quotes.  Do you see any hits coinciding with when you had the intermittent connectivity?  If yes, disable Settings -> G5/G6 Debug Settings -> Allow OB1 unbonding.  
+
+**Asking for Help**  
 If you are still having trouble, you can [ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings).  
