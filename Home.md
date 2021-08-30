@@ -45,8 +45,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
-[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)  
-[Recent Dexcom Transmitter Firmware releases](https://github.com/Navid200/xDrip/wiki/Firmware-Versions)  
+[Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)   
 
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
