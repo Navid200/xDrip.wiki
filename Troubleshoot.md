@@ -15,4 +15,8 @@ Is there [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Con
 If you are still having trouble, you can [ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings).  
 
 **Intermittent connectivity**  
-If you follow all of the above and have readings, but, have intermittent connectivity, go to the logs, enable all categories and search (magnifying glass symbol) for "marked as bonded but we are being asked" without the quotes.  Do you see any hits coinciding with when you had the intermittent connectivity?  If yes, disable Settings -> G5/G6 Debug Settings -> Allow OB1 unbonding.  
+If you follow all of the above and have readings, but, have intermittent connectivity, you need to ensure that you have no battery optimization settings enabled.  There is more than one setting, on some phones, that could affect this.  
+The main battery optimization setting, for xDrip, is shown here (also explained in [Basics](https://github.com/Navid200/xDrip/wiki/Basics#battery-optimization)).  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/dis-bat-opt.png)  
+
+go to the logs, enable all categories and search (magnifying glass symbol) for "marked as bonded but we are being asked" without the quotes.  Do you see any hits coinciding with when you had the intermittent connectivity?  If yes, disable Settings -> G5/G6 Debug Settings -> Allow OB1 unbonding.  
