@@ -20,7 +20,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Is there proper connectivity?](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
-[How to troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
+[Troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [How to ask for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
