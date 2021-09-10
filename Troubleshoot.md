@@ -11,6 +11,7 @@ The G5/G6 status page gives you most of the information you need about how your 
 
 Is there [proper connectivity](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)?  If not, you need to resolve that before anything else. 
  Don't waste your time starting the sensor.  If there is a command stuck in the queue, [clear](https://github.com/Navid200/xDrip/wiki/Clear-Queue) the queue.  
+
 If there is no proper connectivity, if you don't see "scanning" on the G5/G6 status page, you should tap on "Restart Collector" on the classic status page.  You may need to approve a pair request, which may come up any time up to 5 minutes after tapping on restart collector.  
 If there is still no proper connectivity, change the last character of the transmitter ID and apply.  Then, change it back.  Now, the system status page should show hunting transmitter.  It should connect.  
 
