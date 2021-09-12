@@ -60,4 +60,5 @@ The instructions and guides here are based on my experience as a user, and someo
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
-<!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->
+<!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->  
+[Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)
