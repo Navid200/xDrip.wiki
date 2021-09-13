@@ -1,7 +1,6 @@
 This doesn't happen very often.  
 But, it has been observed when there is too much blood and it gets into the contacts, it could interfere with the accuracy of the sensor.  The readings become consistently low.
-
-If you experience consistent low readings that are not real, you can follow the instructions here:  
+If you experience consistent low readings that are not real, you can follow the instructions below:  
 
 1. Familiarize yourself with the [instructions](https://github.com/Navid200/xDrip/wiki/Removing-G6-Transmitter-without-damaging-the-sensor) for removing the transmitter from the sensor.  
 2. Have rubbing alcohol and some Q-tips ready.  
