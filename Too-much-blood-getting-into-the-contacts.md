@@ -7,4 +7,4 @@ If you experience consistent low readings that are not real, you can follow the 
 3. Monitor the system status page.  Pay attention to the "Last Connected" line.  
 4. A few seconds after last connected updates, remove the transmitter.  
 5. Only if there is too much blood, use Q-tips and rubbing alcohol to clean it.  
-6. Wait a few seconds for the alcohol to evaporate.  Insert the transmitter back in.  As long as you complete these tasks before the next read cycle, the transmitter will never know that you removed it and there will be no interruption with the session in progress.  
+6. Wait a few seconds for the alcohol to evaporate.  Insert the transmitter back in.  As long as you complete these tasks before the next read cycle (5 minutes), the transmitter will never know that you removed it and there will be no interruption with the session in progress.  
