@@ -6,8 +6,8 @@ Alternatively, you can create the two images from [Nightscout](https://github.co
 Create a document using your favorite word processor. On the first page, enter your name, contact details, date, and doctor's name.  
 Enter the names of your insulins and how much you take from each.  
 
-Import the graph you emailed to yourself into page 2. At the top of the page, enter Ambulatory Glucose Profile Report (AGP) and the date range. Also include your Low Value and High Value (which you can find under Settings, Glucose Units).  
-Import the other page you emailed to yourself, containing all the parameters, into page 3. Add the date range, and your Low Value and High Value on this page as well.  
+Import the graph you emailed to yourself into page 2. At the top of the page, enter Ambulatory Glucose Profile Report (AGP) and the date range. Also include your Low Value and High Value (which you can find under Settings, Glucose Units) if you are using images from xDrip.  If you are using images from Nightscout, the parameters are already included in the image.    
+Import the other page you emailed to yourself, containing all the parameters, into page 3. Add the date range, and your Low Value and High Value (if you are using images from xDrip and not Nightscout) on this page as well.  
 
 Now print this document into a PDF file.  
 You can provide this as your report to your Endocrinologist.  
