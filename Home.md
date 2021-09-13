@@ -46,6 +46,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)   
+[Consistent low readings](https://github.com/Navid200/xDrip/wiki/Too-much-blood-getting-into-the-contacts)  
 
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
