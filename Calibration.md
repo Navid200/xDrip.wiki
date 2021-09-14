@@ -12,7 +12,7 @@ If everything was perfect, the more calibrations we performed, the more accurate
  
 
 ### Delay  
-The blood glucose is the cause.  The interstitial fluid glucose is the effect.  The blood glucose is not always constant.  There is a delay (about 15 minutes) from when the blood glucose changes until the interstitial fluid glucose changes accordingly. This delay complicates the matter.  You can see a good description [here](https://youtu.be/o6bEJ3wko4g).  
+The blood glucose is the cause.  The interstitial fluid glucose is the effect.  The blood glucose is not always constant.  There is a delay (about 15 minutes) from when the blood glucose changes until the interstitial fluid glucose changes accordingly. This delay complicates the matter.  You can see a good description [here](https://www.youtube.com/watch?v=vylZB-m22Sc).  
 If your blood glucose is rapidly increasing, or decreasing, what your CGM shows will be very different than what your blood glucose is at the time.  
 Therefore, you should never calibrate when the glucose is changing rapidly.  If you do, you could actually degrade accuracy instead of improving it.  
 
