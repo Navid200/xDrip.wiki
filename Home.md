@@ -12,6 +12,7 @@ The instructions and guides here are based on my experience as a user, and someo
 
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
+[My xDrip Version](https://github.com/Navid200/xDrip/wiki/My-xDrip-Version)  
 
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
