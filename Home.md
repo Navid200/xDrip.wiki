@@ -13,6 +13,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [My xDrip Version](https://github.com/Navid200/xDrip/wiki/My-xDrip-Version)  
+[Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
 
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
@@ -24,7 +25,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
 [Asking for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
-[Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
 
 [What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do)  
     
