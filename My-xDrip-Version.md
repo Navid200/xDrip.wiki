@@ -1,0 +1,1 @@
+To see what version of xDrip you are running, look at the [classic](https://github.com/Navid200/xDrip/wiki/Basics#system-status) status page.  
