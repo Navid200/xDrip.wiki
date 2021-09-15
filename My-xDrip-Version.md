@@ -1,2 +1,2 @@
-To see what version of xDrip you are running, look at the status page.  
+To see what version of xDrip you are running, look at the classic status page.  
 To get to the status pages, tap on to left menu button and choose "System Status".  You can swipe left or right to access different status pages.  Each has a heading at the top.  You should have "Classic Status Page" at the top to see what version of xDrip you have.  
