@@ -52,6 +52,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Custom alarm sound](https://github.com/Navid200/xDrip/wiki/Custom-Alert-Sound)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
