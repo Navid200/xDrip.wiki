@@ -1,4 +1,4 @@
-These are the recommended G6 settings for the January 29, 2021 release of xDrip or later.  
+These are the recommended G6 settings for the January 29, 2021 release of xDrip or later.  Click/tap on the links to see the details.  
 
 * [Settings -> G5/G6 Debug Settings](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-recommended-settings.png)  
 Enable all recommended settings even if you see "G5" in the description.  
