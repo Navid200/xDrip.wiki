@@ -10,11 +10,31 @@ The instructions and guides here are based on my experience as a user, and someo
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
 <br/>
 
+### General
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [My xDrip Version](https://github.com/Navid200/xDrip/wiki/My-xDrip-Version)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
+[Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
+[Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
+[Custom alarm sound](https://github.com/Navid200/xDrip/wiki/Custom-Alert-Sound)  
+[How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
+[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
+[Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
+[Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+[How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
+[Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
+[Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
+[What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
+[Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
+[Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
+[Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)  
+[Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
 
+<br/>  
+
+### Dexcom  
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
@@ -48,22 +68,5 @@ The instructions and guides here are based on my experience as a user, and someo
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)   
 [Consistent incorrect low readings](https://github.com/Navid200/xDrip/wiki/Too-much-blood-getting-into-the-contacts)  
-
-[Can I update xDrip?](https://github.com/Navid200/xDrip/wiki/Updates)  
-[Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
-[Custom alarm sound](https://github.com/Navid200/xDrip/wiki/Custom-Alert-Sound)  
-[How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
-[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
-[Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
-[Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
-[How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
-[Can I follow more than 1 person?](https://github.com/Navid200/xDrip/wiki/Variants)  
-[Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
-[What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
-[Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
-[Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
-[Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)  
-[Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
 
 <!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->  
