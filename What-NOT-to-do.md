@@ -1,4 +1,4 @@
-**Don't change the transmitter ID until you intend to use it.**  
+**Don't change the transmitter ID until you intend to use the new one.**  
 As soon as you establish connectivity to a new transmitter, even if you don't start a sensor, the counter starts counting the number of days.  Since the number of days you can use a transmitter is [limited](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime), don't connect unless you intend to start using the transmitter.  
 
 **Don't start a sensor on a new G6 transmitter before voltages are shown.**  
