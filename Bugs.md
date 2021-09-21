@@ -9,3 +9,4 @@
 [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503)  Nov. 2020  
 [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518)  Nov. 2020  
 [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617)  Jan. 2021  
+[xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690)  March 2021  
