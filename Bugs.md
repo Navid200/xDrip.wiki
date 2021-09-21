@@ -2,4 +2,4 @@
 [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) Aug. 2018  
 [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565)  Aug. 2018  
 [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642)  Oct. 2018  
-
+[Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077)  Nov. 2019  
