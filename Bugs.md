@@ -15,3 +15,4 @@
 [Voice readings malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1757)  June 2021  
 [Settings search malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1781)  July 2021  
 [Smart alert malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1786)  July 2021  
+[Watches interfering with pair request](https://github.com/NightscoutFoundation/xDrip/issues/1789)  July 2021  
