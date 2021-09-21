@@ -8,3 +8,4 @@
 [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299)  May 2020  
 [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503)  Nov. 2020  
 [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518)  Nov. 2020  
+[Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617)  Jan. 2021  
