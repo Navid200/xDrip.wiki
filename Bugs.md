@@ -5,3 +5,4 @@
 [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077)  Nov. 2019  
 [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229)  Feb. 2020  
 [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269)  Mar. 2020  
+[Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299)  May 2020  
