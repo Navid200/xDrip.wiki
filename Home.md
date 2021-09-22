@@ -10,15 +10,20 @@ The instructions and guides here are based on my experience as a user, and someo
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/xDinaction.png)  
 <br/>
 
-### General
+
+
+**Installation**  
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
-[Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [xDrip Version](https://github.com/Navid200/xDrip/wiki/xDrip-Version)  
+[Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
+[Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
+[Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+
+[Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
 [Asking for help](https://github.com/Navid200/xDrip/wiki/Asking-for-help)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
-[Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
 
 **Alerts**  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
@@ -30,12 +35,10 @@ The instructions and guides here are based on my experience as a user, and someo
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
-[Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
 [Follow more than 1 person](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
-[Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
 [Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)  
 
