@@ -19,10 +19,14 @@ The instructions and guides here are based on my experience as a user, and someo
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
+
+**Alerts**  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Custom alarm sound](https://github.com/Navid200/xDrip/wiki/Custom-Alert-Sound)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
+[Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
+
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
@@ -33,7 +37,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
 [Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)  
-[Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
 
 <br/>  
 
