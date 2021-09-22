@@ -15,6 +15,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [xDrip Version](https://github.com/Navid200/xDrip/wiki/xDrip-Version)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
+[Asking for help](https://github.com/Navid200/xDrip/wiki/Asking-for-help)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
