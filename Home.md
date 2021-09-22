@@ -43,7 +43,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [How to start G6](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)   
 [Is there proper connectivity?](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)  
 [Troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
-[Asking for help](https://github.com/Navid200/xDrip/wiki/No-Readings)    
+[Asking for help with Dexcom](https://github.com/Navid200/xDrip/wiki/No-Readings)    
 [What is Native mode?](https://github.com/Navid200/xDrip/wiki/Native-Algorithm)  
 
 [What NOT to do!](https://github.com/Navid200/xDrip/wiki/What-NOT-to-do)  
