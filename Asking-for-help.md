@@ -1,4 +1,4 @@
-If you need help with Dexcom, please go through the items on this [page](https://github.com/Navid200/xDrip/wiki).  
+If you need help with Dexcom, please go through the items on this [page](https://github.com/Navid200/xDrip/wiki) under the Dexcom heading.  
 If you still need help, post on [facebook](https://www.facebook.com/groups/xDripG5) or in the [Gitter](https://gitter.im/jamorham/xDrip-plus) room or in the xDrip [Discussions](https://github.com/Navid200/xDrip/discussions). The advantage of the facebook group or xDrip Discussions is that it will be much easier to find your thread and every response to it.  
 
 The first post is very important. Keep it as short as possible. But, ensure to include the following:  
