@@ -68,7 +68,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [What is Transmitter Queue?](https://github.com/Navid200/xDrip/wiki/Queue)  
 [Can I clear the queue?](https://github.com/Navid200/xDrip/wiki/Clear-Queue)  
 [Can I hard reset a transmitter?](https://github.com/Navid200/xDrip/wiki/Hard-Reset-a-Dexcom-Transmitter)  
-[Can I use xDrip for a sensor started already?](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
+[Sensor already started with another device/app](https://github.com/Navid200/xDrip/wiki/Session-in-progress)  
 [Frequent pair requests](https://github.com/Navid200/xDrip/wiki/Frequent-Bluetooth-Pair-Requests)  
 [Is transmitter under warranty?](https://github.com/Navid200/xDrip/wiki/Warranty)  
 [Gel on the transmitter contacts](https://github.com/Navid200/xDrip/wiki/Dielectric-Grease-in-Dexcom-G6-Sensor)    
