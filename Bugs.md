@@ -1,8 +1,8 @@
-296  [Initial calibration issues with Bluetooth glucose meters](https://github.com/NightscoutFoundation/xDrip/issues/296) Feb. 2018  
-553  [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) Aug. 2018  
+296 [Initial calibration issues with Bluetooth glucose meters](https://github.com/NightscoutFoundation/xDrip/issues/296) Feb. 2018  
+553 [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) Aug. 2018  
 565 [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565)  Aug. 2018  
 642 [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642)  Oct. 2018  
-[Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929)  June 2019  
+929 [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929)  June 2019  
 [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077)  Nov. 2019  
 [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229)  Feb. 2020  
 [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269)  Mar. 2020  
