@@ -5,7 +5,7 @@
 929 [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929)  June 2019  
 1077 [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077)  Nov. 2019  
 1229 [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229)  Feb. 2020  
-[Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269)  Mar. 2020  
+1269 [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269)  Mar. 2020  
 [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299)  May 2020  
 [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503)  Nov. 2020  
 [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518)  Nov. 2020  
