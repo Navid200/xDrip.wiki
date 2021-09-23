@@ -18,5 +18,5 @@
 | [1705](https://github.com/NightscoutFoundation/xDrip/issues/1705) | Android 11 database restore (import) malfunction | | 11 | 2021.04.22  
 | [1757](https://github.com/NightscoutFoundation/xDrip/issues/1757) | Voice readings malfunction | | | 2021.06.18  
 | [1781](https://github.com/NightscoutFoundation/xDrip/issues/1781) | Settings search malfunction | | | 2021.07.14  
-| 1786 | [Smart alert malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1786) | | | 2021.07.20  
+| [1786](https://github.com/NightscoutFoundation/xDrip/issues/1786) | Smart alert malfunction | | | 2021.07.20  
 | 1789 | [Watches interfering with pair request](https://github.com/NightscoutFoundation/xDrip/issues/1789) | Dexcom | 10-11 | 2021.07.23  
