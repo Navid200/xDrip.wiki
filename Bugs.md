@@ -2,7 +2,7 @@
 |---|---------|--------|---------|--------|
 | [296](https://github.com/NightscoutFoundation/xDrip/issues/296) | Initial calibration issues with Bluetooth glucose meters | | |2018.02.08  
 | [553](https://github.com/NightscoutFoundation/xDrip/issues/553) | Seekbar title not visible on a small device | | | 2018.08.18  
-| 565 | [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565) | | | 2018.08.27  
+| [565](https://github.com/NightscoutFoundation/xDrip/issues/565) | Three decimal points resulting in incorrect treatment entry | | | 2018.08.27  
 | 642 | [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642) | | | 2018.10.26  
 | 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | Nightscout | | 2019.06.23  
 | 1077 | [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077) | | | 2019.11.02  
