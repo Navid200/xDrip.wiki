@@ -19,4 +19,4 @@
 | [1757](https://github.com/NightscoutFoundation/xDrip/issues/1757) | Voice readings malfunction | | | 2021.06.18  
 | [1781](https://github.com/NightscoutFoundation/xDrip/issues/1781) | Settings search malfunction | | | 2021.07.14  
 | [1786](https://github.com/NightscoutFoundation/xDrip/issues/1786) | Smart alert malfunction | | | 2021.07.20  
-| 1789 | [Watches interfering with pair request](https://github.com/NightscoutFoundation/xDrip/issues/1789) | Dexcom | 10-11 | 2021.07.23  
+| [1789](https://github.com/NightscoutFoundation/xDrip/issues/1789) | Watches interfering with pair request | Dexcom | 10-11 | 2021.07.23  
