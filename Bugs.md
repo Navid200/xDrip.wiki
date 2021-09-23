@@ -11,7 +11,7 @@
 1518 [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518)  Nov. 2020  
 1617 [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617)  Jan. 2021  
 1690 [xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690)  March 2021  
-[G5 Dexcom receiver loses connectivity after Feb. 4, 2021](https://github.com/NightscoutFoundation/xDrip/issues/1692)  Apr. 2021  
+1692 [G5 Dexcom receiver loses connectivity after Feb. 4, 2021](https://github.com/NightscoutFoundation/xDrip/issues/1692)  Apr. 2021  
 [Android 11 database restore (import) malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1705)  Apr. 2021  
 [Voice readings malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1757)  June 2021  
 [Settings search malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1781)  July 2021  
