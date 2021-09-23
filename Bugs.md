@@ -6,7 +6,7 @@
 | 642 | [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642) | | | 2018.10.26  
 | 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | Nightscout | | 2019.06.23  
 | 1077 | [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077) | | | 2019.11.02  
-| 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | | Feb. 2020  
+| 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | | 2020.02.06  
 | 1269 | [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269) | | 10 | Mar. 2020  
 | 1299 | [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299) | | | May 2020  
 | 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | | 11 | Nov. 2020  
