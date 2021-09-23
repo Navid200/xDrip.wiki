@@ -1,22 +1,22 @@
-| # | Subject | Android | Opened |
-|---|---------|---------|--------|
-| 296 | [Initial calibration issues with Bluetooth glucose meters](https://github.com/NightscoutFoundation/xDrip/issues/296) | |Feb. 2018  
-| 553 | [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) | | Aug. 2018  
-| 565 | [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565) | | Aug. 2018  
-| 642 | [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642) | | Oct. 2018  
-| 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | | June 2019  
-| 1077 | [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077) | | Nov. 2019  
-| 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | Feb. 2020  
-| 1269 | [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269) | 10 | Mar. 2020  
-| 1299 | [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299) | | May 2020  
-| 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | 11 | Nov. 2020  
-| 1518 | [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518) | | Nov. 2020  
-| 1617 | [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617) | | Jan. 2021  
-| 1664 | [Android 10 and 11 link interruptions with G6](https://github.com/NightscoutFoundation/xDrip/issues/1664) | 10-11 | March 2021  
-| 1690 | [xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690) | | March 2021  
-| 1692 | [G5 Dexcom receiver loses connectivity after Feb. 4, 2021](https://github.com/NightscoutFoundation/xDrip/issues/1692) | | Apr. 2021  
-| 1705 | [Android 11 database restore (import) malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1705) | 11 | Apr. 2021  
-| 1757 | [Voice readings malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1757) | | June 2021  
-| 1781 | [Settings search malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1781) | | July 2021  
-| 1786 | [Smart alert malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1786) | | July 2021  
-| 1789 | [Watches interfering with pair request](https://github.com/NightscoutFoundation/xDrip/issues/1789) | 10-11 | July 2021  
+| # | Subject | Sensor | Android | Opened |
+|---|---------|--------|---------|--------|
+| 296 | [Initial calibration issues with Bluetooth glucose meters](https://github.com/NightscoutFoundation/xDrip/issues/296) | | |Feb. 2018  
+| 553 | [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) | | | Aug. 2018  
+| 565 | [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565) | | | Aug. 2018  
+| 642 | [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642) | | | Oct. 2018  
+| 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | | | June 2019  
+| 1077 | [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077) | | | Nov. 2019  
+| 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | | Feb. 2020  
+| 1269 | [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269) | | 10 | Mar. 2020  
+| 1299 | [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299) | | | May 2020  
+| 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | | 11 | Nov. 2020  
+| 1518 | [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518) | | | Nov. 2020  
+| 1617 | [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617) | L2 | Jan. 2021  
+| 1664 | [Android 10 and 11 link interruptions with G6](https://github.com/NightscoutFoundation/xDrip/issues/1664) | G6 | 10-11 | March 2021  
+| 1690 | [xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690) | Libre | | March 2021  
+| 1692 | [G5 Dexcom receiver loses connectivity after Feb. 4, 2021](https://github.com/NightscoutFoundation/xDrip/issues/1692) | G5 | | Apr. 2021  
+| 1705 | [Android 11 database restore (import) malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1705) | | 11 | Apr. 2021  
+| 1757 | [Voice readings malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1757) | | | June 2021  
+| 1781 | [Settings search malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1781) | | | July 2021  
+| 1786 | [Smart alert malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1786) | | | July 2021  
+| 1789 | [Watches interfering with pair request](https://github.com/NightscoutFoundation/xDrip/issues/1789) | Dexcom | 10-11 | July 2021  
