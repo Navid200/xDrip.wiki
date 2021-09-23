@@ -1,16 +1,16 @@
-| # | Subject | Sensor | Android | Opened |
+| # | Subject | Data Source | Android | Opened |
 |---|---------|--------|---------|--------|
 | 296 | [Initial calibration issues with Bluetooth glucose meters](https://github.com/NightscoutFoundation/xDrip/issues/296) | | |Feb. 2018  
 | 553 | [Seekbar title not visible on a small device ](https://github.com/NightscoutFoundation/xDrip/issues/553) | | | Aug. 2018  
 | 565 | [Three decimal points resulting in incorrect treatment entry](https://github.com/NightscoutFoundation/xDrip/issues/565) | | | Aug. 2018  
 | 642 | [Max sync queue size exceeded](https://github.com/NightscoutFoundation/xDrip/issues/642) | | | Oct. 2018  
-| 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | | | June 2019  
+| 929 | [Nightscout follower delay](https://github.com/NightscoutFoundation/xDrip/issues/929) | Nightscout | | June 2019  
 | 1077 | [Numberwall background fails after a phone restart](https://github.com/NightscoutFoundation/xDrip/issues/1077) | | | Nov. 2019  
 | 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | | Feb. 2020  
 | 1269 | [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269) | | 10 | Mar. 2020  
 | 1299 | [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299) | | | May 2020  
 | 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | | 11 | Nov. 2020  
-| 1518 | [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518) | | | Nov. 2020  
+| 1518 | [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout | | Nov. 2020  
 | 1617 | [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617) | L2 | | Jan. 2021  
 | 1664 | [Android 10 and 11 link interruptions with G6](https://github.com/NightscoutFoundation/xDrip/issues/1664) | G6 | 10-11 | March 2021  
 | 1690 | [xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690) | Libre | | March 2021  
