@@ -11,7 +11,7 @@
 | [1299](https://github.com/NightscoutFoundation/xDrip/issues/1299) | Treatment note impacting the vertical axis scale | | | 2020.04.13  
 | [1503](https://github.com/NightscoutFoundation/xDrip/issues/1503) | Android 11 notification channel settings missing | | 11 | 2020.11.11  
 | [1518](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout sync issue | Nightscout | | 2020.11.20  
-| 1617 | [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617) | L2 | | 2021.01.19  
+| [1617](https://github.com/NightscoutFoundation/xDrip/issues/1617) | Graph disappearing for L2 | L2 | | 2021.01.19  
 | 1664 | [Android 10 and 11 link interruptions with G6](https://github.com/NightscoutFoundation/xDrip/issues/1664) | G6 | 10-11 | 2021.03.02  
 | 1690 | [xDrip detecting future data](https://github.com/NightscoutFoundation/xDrip/issues/1690) | MiaoMiao | | 2021.03.30  
 | 1692 | [G5 Dexcom receiver loses connectivity after Feb. 4, 2021](https://github.com/NightscoutFoundation/xDrip/issues/1692) | G5 | | 2021.04.02  
