@@ -9,7 +9,7 @@
 | 1229 | [Datricsae reading mismatch with xDrip graph](https://github.com/NightscoutFoundation/xDrip/issues/1229) | | | 2020.02.06  
 | 1269 | [Android 10 landscape malfunction](https://github.com/NightscoutFoundation/xDrip/issues/1269) | | 10 | 2020.03.11  
 | 1299 | [Treatment note impacting the vertical axis scale](https://github.com/NightscoutFoundation/xDrip/issues/1299) | | | 2020.04.13  
-| 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | | 11 | Nov. 2020  
+| 1503 | [Android 11 notification channel settings missing](https://github.com/NightscoutFoundation/xDrip/issues/1503) | | 11 | 2020.11.11  
 | 1518 | [Nightscout sync issue](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout | | Nov. 2020  
 | 1617 | [Graph disappearing for L2](https://github.com/NightscoutFoundation/xDrip/issues/1617) | L2 | | Jan. 2021  
 | 1664 | [Android 10 and 11 link interruptions with G6](https://github.com/NightscoutFoundation/xDrip/issues/1664) | G6 | 10-11 | March 2021  
