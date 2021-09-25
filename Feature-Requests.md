@@ -9,3 +9,4 @@
 | [555](https://github.com/NightscoutFoundation/xDrip/issues/555) | Unique sound for missed readings alert | 2018.08.20 |  
 | [570](https://github.com/NightscoutFoundation/xDrip/issues/570) | Libre sensor expiry alert | 2018.09.08 |  
 | [616](https://github.com/NightscoutFoundation/xDrip/issues/616) | Eversense integration | 2018.10.08 |  
+| [650](https://github.com/NightscoutFoundation/xDrip/issues/650) | More than 24 hours on-screen coverage option | 2018.10.29 |  
