@@ -5,3 +5,4 @@
 | [131](https://github.com/NightscoutFoundation/xDrip/issues/131) | Medtronic Guardian Connect | 2017.07.15 |  
 | [182](https://github.com/NightscoutFoundation/xDrip/issues/182) - [319](https://github.com/NightscoutFoundation/xDrip/issues/319) - [513](https://github.com/NightscoutFoundation/xDrip/issues/513) | Watch-related | 2017.09.20 |  
 | [400](https://github.com/NightscoutFoundation/xDrip/issues/400) | mDNS support | 2018.04.18 |  
+| [520](https://github.com/NightscoutFoundation/xDrip/issues/520) | Android Auto | 2018.07.24 |  
