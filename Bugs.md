@@ -6,7 +6,7 @@
 | [565](https://github.com/NightscoutFoundation/xDrip/issues/565) | Three decimal points resulting in incorrect treatment entry | | | 2018.08.27 |  
 | [642](https://github.com/NightscoutFoundation/xDrip/issues/642) | Max sync queue size exceeded | | | 2018.10.26 |  
 | [735](https://github.com/NightscoutFoundation/xDrip/issues/735)  | Nightscout sync issue | Nightscout | | 2019.01.07 | 
-| [884](https://github.com/NightscoutFoundation/xDrip/issues/884) | Libre start | Bluecon | Libre | | 2019.05.28 |
+| [884](https://github.com/NightscoutFoundation/xDrip/issues/884) | Libre start | Libre | | 2019.05.28 |
 | [929](https://github.com/NightscoutFoundation/xDrip/issues/929) - [1518](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout follower delay | Nightscout | | 2019.06.23 |  
 | [1077](https://github.com/NightscoutFoundation/xDrip/issues/1077) | Numberwall background fails after a phone restart | | | 2019.11.02 |  
 | [1229](https://github.com/NightscoutFoundation/xDrip/issues/1229) | Datricsae reading mismatch with xDrip graph | | | 2020.02.06 |  
