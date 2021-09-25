@@ -1,3 +1,4 @@
 | Release | Notes |
 |---------|-------|
-| [2020.11.27](https://github.com/NightscoutFoundation/xDrip/releases/tag/2020.11.27) | Frequent pair request resolved |
+| [2020.11.27](https://github.com/NightscoutFoundation/xDrip/releases/tag/2020.11.27) | Frequent pair request resolved |  
+| [2021.02.17](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.02.17) | G5 1.0.4.15 added |  
