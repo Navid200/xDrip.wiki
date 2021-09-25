@@ -3,7 +3,7 @@
 | [91](https://github.com/NightscoutFoundation/xDrip/issues/91) - [164](https://github.com/NightscoutFoundation/xDrip/issues/164) - [351](https://github.com/NightscoutFoundation/xDrip/issues/351) - [464](https://github.com/NightscoutFoundation/xDrip/issues/464) - [569](https://github.com/NightscoutFoundation/xDrip/issues/569) - [833](https://github.com/NightscoutFoundation/xDrip/issues/833) | Simulator-related |2017.03.23 |  
 | [127](https://github.com/NightscoutFoundation/xDrip/issues/127) | Follower scheme using SMS | 2017.06.02 |  
 | [131](https://github.com/NightscoutFoundation/xDrip/issues/131) | Medtronic Guardian Connect | 2017.07.15 |  
-| [182](https://github.com/NightscoutFoundation/xDrip/issues/182) - [319](https://github.com/NightscoutFoundation/xDrip/issues/319) - [513](https://github.com/NightscoutFoundation/xDrip/issues/513) | Watch-related | 2017.09.20 |  
+| [182](https://github.com/NightscoutFoundation/xDrip/issues/182) - [319](https://github.com/NightscoutFoundation/xDrip/issues/319) - [513](https://github.com/NightscoutFoundation/xDrip/issues/513) - [911](https://github.com/NightscoutFoundation/xDrip/issues/911) | Watch-related | 2017.09.20 |  
 | [400](https://github.com/NightscoutFoundation/xDrip/issues/400) | mDNS support | 2018.04.18 |  
 | [520](https://github.com/NightscoutFoundation/xDrip/issues/520) | Android Auto | 2018.07.24 |  
 | [555](https://github.com/NightscoutFoundation/xDrip/issues/555) | Unique sound for missed readings alert | 2018.08.20 |  
