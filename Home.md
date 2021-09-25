@@ -29,6 +29,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why is the alarm so quiet?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
 [Why does the alert raise the music volume?](https://github.com/Navid200/xDrip/wiki/Alert-raising-the-music-volume)  
+[What is Force Speaker?](https://github.com/Navid200/xDrip/wiki/Alert-raising-the-music-volume)  
 [Custom alarm sound](https://github.com/Navid200/xDrip/wiki/Custom-Alert-Sound)  
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
