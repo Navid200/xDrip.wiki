@@ -7,3 +7,4 @@
 | [400](https://github.com/NightscoutFoundation/xDrip/issues/400) | mDNS support | 2018.04.18 |  
 | [520](https://github.com/NightscoutFoundation/xDrip/issues/520) | Android Auto | 2018.07.24 |  
 | [555](https://github.com/NightscoutFoundation/xDrip/issues/555) | Unique sound for missed readings alert | 2018.08.20 |  
+| [570](https://github.com/NightscoutFoundation/xDrip/issues/570) | Libre sensor expiry alert | 2018.09.08 |  
