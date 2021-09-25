@@ -8,3 +8,5 @@ To use the auto update, make sure you are on the update channel you desire first
 
 Enable Automatic update check.  Under update channel, choose the channel you want.  Stable has been tested the most.  Nightly has been released the latest and tested the least.  Those are the two extremes.  You need to choose alpha in order to see the nightly option.  
 You may need to restart.  Now, you will be notified when there is a new release in your selected channel.  
+
+Even if you don't want to use the automatic update feature, you should choose the update channel you prefer.  When you tap on the top right menu button on the main screen and tap on "Check for updated version", xDrip checks your selected channel.  
