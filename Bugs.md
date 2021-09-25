@@ -5,13 +5,13 @@
 | [553](https://github.com/NightscoutFoundation/xDrip/issues/553) | Seekbar title not visible on a small device | | | 2018.08.18 |  
 | [565](https://github.com/NightscoutFoundation/xDrip/issues/565) | Three decimal points resulting in incorrect treatment entry | | | 2018.08.27 |  
 | [642](https://github.com/NightscoutFoundation/xDrip/issues/642) | Max sync queue size exceeded | | | 2018.10.26 |  
+| [735](https://github.com/NightscoutFoundation/xDrip/issues/735) - [1518](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout sync issue | Nightscout | | 2019.01.07 | 
 | [929](https://github.com/NightscoutFoundation/xDrip/issues/929) | Nightscout follower delay | Nightscout | | 2019.06.23 |  
 | [1077](https://github.com/NightscoutFoundation/xDrip/issues/1077) | Numberwall background fails after a phone restart | | | 2019.11.02 |  
 | [1229](https://github.com/NightscoutFoundation/xDrip/issues/1229) | Datricsae reading mismatch with xDrip graph | | | 2020.02.06 |  
 | [1269](https://github.com/NightscoutFoundation/xDrip/issues/1269) | Android 10 landscape malfunction | | 10 | 2020.03.11 |  
 | [1299](https://github.com/NightscoutFoundation/xDrip/issues/1299) | Treatment note impacting the vertical axis scale | | | 2020.04.13 |  
 | [1503](https://github.com/NightscoutFoundation/xDrip/issues/1503) | Android 11 notification channel settings missing | | 11 | 2020.11.11 |  
-| [735](https://github.com/NightscoutFoundation/xDrip/issues/735) - [1518](https://github.com/NightscoutFoundation/xDrip/issues/1518) | Nightscout sync issue | Nightscout | | 2019.01.07 |  
 | [1617](https://github.com/NightscoutFoundation/xDrip/issues/1617) | Graph disappearing for L2 | L2 | | 2021.01.19 |  
 | [1664](https://github.com/NightscoutFoundation/xDrip/issues/1664) | Android 10 and 11 link interruptions with G6 | G6 | 10-11 | 2021.03.02 |  
 | [1690](https://github.com/NightscoutFoundation/xDrip/issues/1690) | xDrip detecting future data | MiaoMiao | | 2021.03.30 |  
