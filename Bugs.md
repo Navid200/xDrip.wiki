@@ -13,7 +13,8 @@
 | [1269](https://github.com/NightscoutFoundation/xDrip/issues/1269) | Android 10 landscape malfunction | | 10 | 2020.03.11 |  
 | [1280](https://github.com/NightscoutFoundation/xDrip/issues/1280) | Database loss | | | 2020.03.22 |
 | [1299](https://github.com/NightscoutFoundation/xDrip/issues/1299) | Treatment note impacting the vertical axis scale | | | 2020.04.13 |  
-| [1331](https://github.com/NightscoutFoundation/xDrip/issues/1331) | Status line layout | | | 2020.05.05 |
+| [1331](https://github.com/NightscoutFoundation/xDrip/issues/1331) | Status line layout | | | 2020.05.05 |  
+| [1360](https://github.com/NightscoutFoundation/xDrip/issues/1360) | Notifications cascading | | | 220.06.04 |  
 | [1503](https://github.com/NightscoutFoundation/xDrip/issues/1503) | Android 11 notification channel settings missing | | 11 | 2020.11.11 |  
 | [1617](https://github.com/NightscoutFoundation/xDrip/issues/1617) | Graph disappearing for L2 | L2 | | 2021.01.19 |  
 | [1664](https://github.com/NightscoutFoundation/xDrip/issues/1664) | Android 10 and 11 link interruptions with G6 | G6 | 10-11 | 2021.03.02 |  
