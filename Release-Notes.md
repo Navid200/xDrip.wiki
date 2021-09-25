@@ -5,4 +5,4 @@
 | [2021.03.08](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.08) | G5 1.0.4.14 firmware was added |  
 | [2021.03.30](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.30) | G6 2.27.2.103 firmware was added |  
 | [2021.05.05](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.05.05) | Preemptive restart will not be applied if transmitter is not capable |  
-|[2021.08.04](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.08.04) | Firefly G6 will not have "Add calibration" instead of initial calibration in the main menu |  
+|[2021.08.04](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.08.04) | Firefly G6 will now have "Add calibration" instead of initial calibration in the main menu |  
