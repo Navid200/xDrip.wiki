@@ -78,3 +78,6 @@ The instructions and guides here are based on my experience as a user, and someo
 [Consistent incorrect low readings](https://github.com/Navid200/xDrip/wiki/Too-much-blood-getting-into-the-contacts)  
 
 <!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->  
+
+---  
+[Bugs](https://github.com/Navid200/xDrip/wiki/Bugs)  
