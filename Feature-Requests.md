@@ -11,3 +11,4 @@
 | [616](https://github.com/NightscoutFoundation/xDrip/issues/616) | Eversense integration | 2018.10.08 |  
 | [650](https://github.com/NightscoutFoundation/xDrip/issues/650) | More than 24 hours on-screen coverage option | 2018.10.29 |  
 | [874](https://github.com/NightscoutFoundation/xDrip/issues/874) | Showing a marked bad reading with a different color | 2019.05.12 |  
+| [904](https://github.com/NightscoutFoundation/xDrip/issues/904) | t:slim integration | 2019.06.06 |  
