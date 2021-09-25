@@ -11,6 +11,7 @@
 | [1077](https://github.com/NightscoutFoundation/xDrip/issues/1077) | Numberwall background fails after a phone restart | | | 2019.11.02 |  
 | [1229](https://github.com/NightscoutFoundation/xDrip/issues/1229) | Datricsae reading mismatch with xDrip graph | | | 2020.02.06 |  
 | [1269](https://github.com/NightscoutFoundation/xDrip/issues/1269) | Android 10 landscape malfunction | | 10 | 2020.03.11 |  
+| [1280](https://github.com/NightscoutFoundation/xDrip/issues/1280) | Database loss | | | 2020.03 |
 | [1299](https://github.com/NightscoutFoundation/xDrip/issues/1299) | Treatment note impacting the vertical axis scale | | | 2020.04.13 |  
 | [1503](https://github.com/NightscoutFoundation/xDrip/issues/1503) | Android 11 notification channel settings missing | | 11 | 2020.11.11 |  
 | [1617](https://github.com/NightscoutFoundation/xDrip/issues/1617) | Graph disappearing for L2 | L2 | | 2021.01.19 |  
