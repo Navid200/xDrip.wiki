@@ -10,3 +10,4 @@
 | [570](https://github.com/NightscoutFoundation/xDrip/issues/570) | Libre sensor expiry alert | 2018.09.08 |  
 | [616](https://github.com/NightscoutFoundation/xDrip/issues/616) | Eversense integration | 2018.10.08 |  
 | [650](https://github.com/NightscoutFoundation/xDrip/issues/650) | More than 24 hours on-screen coverage option | 2018.10.29 |  
+| [874](https://github.com/NightscoutFoundation/xDrip/issues/874) | Showing a marked bad reading with a different color | 2019.05.12 |  
