@@ -16,3 +16,4 @@
 | [972](https://github.com/NightscoutFoundation/xDrip/issues/972) | carelink support | 2019.08.05 |  
 | [1007](https://github.com/NightscoutFoundation/xDrip/issues/1007) | Request for watch support | 2019.09.09 |  
 | [1072](https://github.com/NightscoutFoundation/xDrip/issues/1072) | Omnipod support | 2019.10.28 |  
+| [1216](https://github.com/NightscoutFoundation/xDrip/issues/1216) | Vertical axis extremes | 2020.01.30 |  
