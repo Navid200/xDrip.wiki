@@ -17,3 +17,4 @@
 | [1007](https://github.com/NightscoutFoundation/xDrip/issues/1007) - [1410](https://github.com/NightscoutFoundation/xDrip/issues/1410) | Request for watch support | 2019.09.09 |  
 | [1072](https://github.com/NightscoutFoundation/xDrip/issues/1072) | Omnipod support | 2019.10.28 |  
 | [1216](https://github.com/NightscoutFoundation/xDrip/issues/1216) | Vertical axis extremes | 2020.01.30 |  
+| [1430](https://github.com/NightscoutFoundation/xDrip/issues/1430) | Reception of scanned Libre 2 values| 2020.09.03 |  
