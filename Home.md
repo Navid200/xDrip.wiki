@@ -81,4 +81,5 @@ The instructions and guides here are based on my experience as a user, and someo
 
 ---  
 [Bugs](https://github.com/Navid200/xDrip/wiki/Bugs)  
+[Feature Requests](https://github.com/Navid200/xDrip/wiki/Feature-Requests)  
 [Release Notes](https://github.com/Navid200/xDrip/wiki/Release-Notes)  
