@@ -20,3 +20,4 @@
 | [1430](https://github.com/NightscoutFoundation/xDrip/issues/1430) | Reception of scanned Libre 2 values| 2020.09.03 |  
 | [1448](https://github.com/NightscoutFoundation/xDrip/issues/1448) | Vibration pattern option | 2020.09.24 |  
 | [1474](https://github.com/NightscoutFoundation/xDrip/issues/1474) | Libre 3 support | 2020.10.20 |  
+| [1483](https://github.com/NightscoutFoundation/xDrip/issues/1483) | Include High and Low levels on the statistics page | 2020.10.22 |  
