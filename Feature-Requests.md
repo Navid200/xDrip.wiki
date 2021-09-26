@@ -22,3 +22,4 @@
 | [1474](https://github.com/NightscoutFoundation/xDrip/issues/1474) | Libre 3 support | 2020.10.20 |  
 | [1483](https://github.com/NightscoutFoundation/xDrip/issues/1483) | Include High and Low levels on the statistics page | 2020.10.22 |  
 | [1521](https://github.com/NightscoutFoundation/xDrip/issues/1521) | GlucoMen Day support | 2020.11.23 |  
+| [1597](https://github.com/NightscoutFoundation/xDrip/issues/1597) | Libre 2 raw data sink | 2021.01.08|  
