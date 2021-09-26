@@ -28,3 +28,4 @@
 | [1740](https://github.com/NightscoutFoundation/xDrip/issues/1740) | Hide infrequently used settings | 2021.05.24 |  
 | [1754](https://github.com/NightscoutFoundation/xDrip/issues/1754) | Support novopen 6 |  2021.06.12 |  
 | [1762](https://github.com/NightscoutFoundation/xDrip/issues/1762) | Consistent behavior and capability of alerts | 2021.06.21 |  
+| [1769](https://github.com/NightscoutFoundation/xDrip/issues/1769) | Maintains selected default time span even after time buttons are removed | 2021.06.27 |  
