@@ -26,3 +26,4 @@
 | [1658](https://github.com/NightscoutFoundation/xDrip/issues/1658) | Don't delay ascending volume profile | 2021.02.25 |  
 | [1672](https://github.com/NightscoutFoundation/xDrip/issues/1672) | Don't enable Out of process libre algorithm | 2021.03.14 |  
 | [1740](https://github.com/NightscoutFoundation/xDrip/issues/1740) | Hide infrequently used settings | 2021.05.24 |  
+| [1754](https://github.com/NightscoutFoundation/xDrip/issues/1754) | Support novopen 6 |  2021.06.12 |  
