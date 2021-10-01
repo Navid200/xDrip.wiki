@@ -1,5 +1,6 @@
 | Release | Notes |
 |---------|-------|
+| [2018.08.18](https://github.com/NightscoutFoundation/xDrip/releases/tag/2018.08.18) | Hard reset does not require engineering mode |
 | [2020.11.27](https://github.com/NightscoutFoundation/xDrip/releases/tag/2020.11.27) | Frequent pair request resolved |  
 | [2021.02.17](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.02.17) | G5 1.0.4.15 firmware was added |  
 | [2021.03.08](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.08) | G5 1.0.4.14 firmware was added |  
