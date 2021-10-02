@@ -37,6 +37,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
+[xDrip Sync not working](https://github.com/Navid200/xDrip/wiki/xDrip-Sync-not-working)  
 [Follow more than 1 person](https://github.com/Navid200/xDrip/wiki/Variants)  
 [Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
