@@ -34,11 +34,13 @@ The instructions and guides here are based on my experience as a user, and someo
 [How to snooze alarm](https://github.com/Navid200/xDrip/wiki/Snooze)  
 [Alert re-raise malfunction](https://github.com/Navid200/xDrip/wiki/Alert-re%E2%80%90raise-malfunction)  
 
-[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
-[Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)  
+**Follow**  
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
 [xDrip Sync not working](https://github.com/Navid200/xDrip/wiki/xDrip-Sync-not-working)  
 [Follow more than 1 person](https://github.com/Navid200/xDrip/wiki/Variants)  
+
+[Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
+[Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)   
 [Easy way to create a report?](https://github.com/Navid200/xDrip/wiki/Simple-Report)  
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
