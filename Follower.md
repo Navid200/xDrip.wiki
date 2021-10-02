@@ -5,11 +5,13 @@ There are several options for following someone's readings.
 This is easy to set up.  But, it relies on Google.  
 On master, go to Settings -> xDrip+ Sync settings, and tap on "Be master for followers".  
 Disable "Allow follower actions".  Otherwise, the follower will be able to stop the sensor on master.  
+Ensure "Disable all sync features", at the bottom of the page, is disabled.  
 Tap on Settings -> Show Settings QR codes.  
 Tap on xDrip plus security key settings only.  
 
 On the follower, tap on Settings -> Auto configure.  
 Scan the QR code shown on the master screen.  This will change all the settings, on the follower, to follow the master.  
+Ensure Settings -> xDrip+ Sync settings -> Disable all sync features is disabled.  
 <br/>
 
 #### 2. Nightscout Follower
