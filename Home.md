@@ -1,8 +1,6 @@
-# xDrip+ Support
+# xDrip+ Support  
 
-This is not an alternative to xDrip+.  I support xDrip+ (xDrip).  
-
-You need the advice of a competent medical professional (endocrinologist) to control your diabetes.  Neither xDrip nor this page provides that.  There is no medical advice here.  
+You need the advice of a competent medical professional (endocrinologist) to control your diabetes.  There is no medical advice here.  
 
 The instructions and guides here are based on my experience as a user, and someone who helps other users, of Dexcom G5 and G6 with xDrip.  They are provided to help you use xDrip.  
 
