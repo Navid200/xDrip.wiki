@@ -16,6 +16,8 @@ Enable all the recommended settings even if you see "G5" in the description.
 
 * For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
 
+* Use Android Settings -> Apps & notifications -> xDrip+ -> Mobile data and WiFi to enable "Background data" and "Unrestricted data usage".
+
 * Restart the phone.  
 
 <br/>
