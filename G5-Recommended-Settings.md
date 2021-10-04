@@ -14,6 +14,8 @@ Enable Samsung workarounds even if your phone is not Samsung.
 
 * For Android 11, enable background location access as explained in "[Basics](https://github.com/Navid200/xDrip/wiki/Basics#location-and-bluetooth)".  
 
+* Use Android Settings -> Apps & notifications -> xDrip+ -> Mobile data and WiFi to enable "Background data" and "Unrestricted data usage".
+
 * Restart the phone.  
 
 <br/>
