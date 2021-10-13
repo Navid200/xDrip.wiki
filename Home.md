@@ -16,6 +16,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
+<br/>
 
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
