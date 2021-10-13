@@ -2,5 +2,5 @@ You cannot install xDrip multiple times on the same phone.  But, xDrip variants 
 
 You can use each instance to follow a different person.   
 
-You can download nightly variants here: https://drive.google.com/open?id=0B6mvYVNVC-fOWkxnVF80dlFabjQ  
+You can download nightly variants here: https://drive.google.com/drive/folders/0B6mvYVNVC-fOWkxnVF80dlFabjQ?resourcekey=0-ebguuiPuB1wUI9Rp2zjMNg  
 View as list -> sort by last modified  
