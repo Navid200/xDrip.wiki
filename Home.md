@@ -82,6 +82,7 @@ The instructions and guides here are based on my experience as a user, and someo
 
 <!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->  
 
+---
 [WearOS](https://github.com/Navid200/xDrip/wiki/WearOS-Instructions)  
 
 ---  
