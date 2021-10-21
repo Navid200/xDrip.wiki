@@ -1,4 +1,4 @@
-A G6 transmitter is shown in the following figure.  Where the sensor prong latches is marked in the figure.  
+A G6 transmitter is shown in the following figure.  Where the sensor prong latch is marked in the figure.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-tx-side-2.png)  
 
 A sensor is shown in the following figure.  
