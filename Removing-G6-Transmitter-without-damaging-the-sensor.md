@@ -4,7 +4,7 @@ A G6 transmitter is shown in the following figure.  Where the sensor prong latch
 A sensor is shown in the following figure.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/g6-snsr-top.png)    
 
-The flexible material puts pressure on the transmitter.  When snapping in the transmitter, the pressure you sense is from this material.  
+The flexible material puts pressure on the transmitter.  When snapping in the transmitter, the resistance you sense is from this material.  
 When the transmitter is properly seated into the sensor, the two sensor prongs latch into the sides of the transmitter, and the contacts and their surrounding material keep the transmitter tightly in place.  
 
 To remove the transmitter, we need to gently push the prongs away from the transmitter.  We can do that using a very thin but sturdy object.  The following shows how you can use the plastic packaging of a sensor for creating such a tool.
