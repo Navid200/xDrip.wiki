@@ -45,6 +45,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [What is engineering mode?](https://github.com/Navid200/xDrip/wiki/Engineering-mode)  
 [Stop xDrip](https://github.com/Navid200/xDrip/wiki/Disable-Collection)  
 [Sensor Expiry](https://github.com/Navid200/xDrip/wiki/Sensor-Expiry)  
+[Bluetooth headphone interruption](https://github.com/Navid200/xDrip/wiki/Bluetooth-headphones-pause-every-5-minutes)  
 
 <br/>  
 
