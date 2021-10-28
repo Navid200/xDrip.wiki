@@ -8,6 +8,5 @@ It is hard to provide instructions for all available brands and models of handse
 [G5](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)    
 2. Disable any battery optimization/adaptation settings you can find under Android Settings -> Battery.  
-3. If the problem persists, and you are on Android 10 or higher, disable "Avoid Scanning" on the G5/G6 Debug Settings page.  
-You can also disable "Minimize Scanning".  
+3. If the problem persists, and you are on Android 10 or higher, disable "Avoid Scanning" on the G5/G6 Debug Settings page. You can also disable "Minimize Scanning".  
 3. If the problem persists, reenable "Minimize Scanning" and "Avoid Scanning" on Android 10 or higher, and disable "Allow OB1 Unbonding".  
