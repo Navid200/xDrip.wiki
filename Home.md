@@ -81,6 +81,7 @@ The instructions and guides here are based on my experience as a user, and someo
 [How long will a transmitter work?](https://github.com/Navid200/xDrip/wiki/Transmitter-Lifetime)  
 [Please report unknown firmware!](https://github.com/Navid200/xDrip/wiki/Report-Firmware)   
 [Consistent incorrect low readings](https://github.com/Navid200/xDrip/wiki/Too-much-blood-getting-into-the-contacts)  
+[Intermittent connectivity](https://github.com/Navid200/xDrip/wiki/Intermittent-Connectivity)  
 
 <!-- [How to lower FUZZER](https://github.com/Navid200/xDrip/wiki/How-to-lower-the-FUZZER)  -->  
 
