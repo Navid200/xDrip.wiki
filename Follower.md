@@ -12,6 +12,12 @@ Tap on xDrip plus security key settings only.
 On the follower, tap on Settings -> Auto configure.  
 Scan the QR code shown on the master screen.  This will change all the settings, on the follower, to follow the master.  
 Ensure Settings -> xDrip+ Sync settings -> Disable all sync features is disabled.  
+
+In some cases, the scan does not work.  You can manually set up the follower.  
+Under Settings -> Hardware Data Source, select xDrip+ Sync Follower.  
+Then, go to Settings -> xDrip+ Sync Settings and tap on "Handset Group Security Sync Key".  Make sure the key matches the key on the same page on the master.  
+
+On both master and follower ensure that Settings -> xDrip+ Sync Settings -> Disable all sync features is disabled.
 <br/>
 
 #### 2. Nightscout Follower
