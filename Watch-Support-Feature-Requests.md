@@ -2,5 +2,6 @@ Please don't open a new issue if you want to submit a request for support for a 
 
 | Manufacturer | Model | Request | PR | Status |
 |--------------|-------|---------|----|--------|
+| Finowatch | | [Oct 2018](https://github.com/NightscoutFoundation/xDrip/issues/648) | | |
 | [Amazfit](https://www.amazfit.com/us/) | [GTR](https://www.amazfit.com/us/gtr2.html) | [Sep 2019](https://github.com/NightscoutFoundation/xDrip/issues/1007) | | |  
 | TicWatch | Pro | [Oct 2019](https://github.com/NightscoutFoundation/xDrip/issues/1048) | | |  
