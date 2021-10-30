@@ -7,3 +7,4 @@ Please don't open a new issue if you want to submit a request for support for a 
 | TicWatch | Pro | [Oct 2019](https://github.com/NightscoutFoundation/xDrip/issues/1048) | | |  
 | Mi Band | 5 | [Aug 2020](https://github.com/NightscoutFoundation/xDrip/issues/1410) | [Feb 2021](https://github.com/NightscoutFoundation/xDrip/pull/1659) | Review |  
 | Skagen Falster | 3 | [Dec 2020](https://github.com/NightscoutFoundation/xDrip/issues/1576) | | |  
+| Honor | Magic Watch 2 | [Sep 2021](https://github.com/NightscoutFoundation/xDrip/issues/1838) | | |  
