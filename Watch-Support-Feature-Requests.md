@@ -1,4 +1,5 @@
-Please don't open a new issue if you want to submit a request for support for a new watch.  Instead please post in the [Discussions](https://github.com/Navid200/xDrip/discussions).  Please include as much information as you can about it.  It would help to know if you already have the device.  
+Please don't open a new issue if you want to submit a request for support for a new watch.  Please also don't post in this thread.  Instead, please post in the [Discussions](https://github.com/Navid200/xDrip/discussions).  Please include as much information as you can about it.    
+
 
 | Manufacturer | Model | Request | PR | Status |
 |--------------|-------|---------|----|--------|
