@@ -1,2 +1,2 @@
-As a sensor ages, the accuracy diminishes, and the correlation with interstitial fluid glucose deteriorates.  
+As a sensor ages, its accuracy diminishes, and the correlation with interstitial fluid glucose deteriorates.  
 Noise is the rapid oscillatory fluctuation of readings that is due to the sensor malfunction rather than a real representation of your blood glucose.  
