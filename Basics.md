@@ -11,7 +11,7 @@ Don't establish connectivity to a transmitter unless you intend to use it. As so
 ### Uninstall Dexcom app
 You cannot have both xDrip and Dexcom app (or modified Dexcom app) receiving directly from the same transmitter at the same time. You can use one or the other.
 
-If you want to use xDrip, you should ideally uninstall the Dexcom app first. If you need to use both, only one can be a collector and the other must be a follower.  
+If you want to use xDrip, you should ideally uninstall the Dexcom app first. If you need to use both, only the Dexcom app can be a collector and xDrip must be a follower.  
 <br/>
 
 ### Phone Time Accuracy
