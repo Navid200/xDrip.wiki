@@ -29,7 +29,7 @@ However, depending on device and Android version, you may need to look elsewhere
 <br/>
 
 ### Location and Bluetooth
-In Android, you should have Location and Bluetooth active. If you put your phone in Airplane mode, you need to enable Bluetooth if you want xDrip to work.
+In Android, you should have Location and Bluetooth active. If you put your phone in Airplane mode, you need to enable Bluetooth if you want xDrip to continue to work.
 
 For Android 11, you should enable background location access.  
 Android Settings -> App Settings -> xDrip -> Location  
