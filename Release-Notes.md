@@ -15,3 +15,4 @@
 |[2021.08.04](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.08.04) | Firefly G6 will now have "Add calibration" instead of initial calibration in the main menu |  
 | [2021.10.04](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.10.04) | Atom is supported now |   
 | [2021.10.17](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.10.17) | Libre 2 all house and oop2 improvements |  
+| [2021.10.13](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.10.13) | Don't ask to enable oop if libreoop2 is found |  
