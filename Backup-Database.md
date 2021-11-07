@@ -3,5 +3,5 @@ Do you need to uninstall xDrip?  If yes, you should backup the database as well 
 
 To backup, from the top right menu button on the main screen, tap on Import /Export features -> Export database  
 This will execute two tasks:  
-1- Saves the database to Internal storage -> xdrip -> export********-******.zip
+1- Saves the database to Internal storage -> xdrip -> export********-******.zip  
 2- Saves settings to Internal storage -> Download -> xDrip-export
