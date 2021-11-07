@@ -25,6 +25,7 @@ The instructions and guides here are provided to help you use xDrip.
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [What is noise?](https://github.com/Navid200/xDrip/wiki/Noise)  
+[Backup database](https://github.com/Navid200/xDrip/wiki/Backup-Database)  
 
 **Alerts**  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
