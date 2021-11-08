@@ -12,4 +12,6 @@ Let's say you have bought a new phone.  The best course of action is to restore 
 3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
 4. Create an xdrip folder on the new phone, if it doesn't exist, and place the database file in it.    
 5. Restore the database on the new phone only if you have not already started collection on the new phone.  
+This will bring the readings history and your alerts from the old phone into the new phone.  
 6. Set up the new phone as your new collector.  You should disable collection on the old phone first.  
+7. If you want to bring in more settings from the old phone, you need to transfer the settings file from the old phone to the new phone and load it.  
