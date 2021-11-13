@@ -9,7 +9,7 @@ If you are coming from G5, or another CGM, you need to get used to factory calib
 <br/>  
 <br/>  
 
-1.  If you are using an old version of xDrip, update to the March 8, 2021 [release](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.03.08).  Use a web browser to access the link.  Tap on the .apk file, under assets, to download.  Install over your existing xDrip.  No need to uninstall first.  Verify, on the classic status page, that you have successfully installed the intended release.   
+1.  If you are using an old version of xDrip, [update](https://github.com/Navid200/xDrip/wiki/Updates) to the current stable release.  
 
 2.  Set "G5/G6 Transmitter" under &nbsp; Settings -> Hardware Data Source.  
 
