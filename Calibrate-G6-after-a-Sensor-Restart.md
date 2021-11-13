@@ -3,7 +3,7 @@ Your readings will start after the warm up and will be significantly higher than
 
    - Only calibrate when the trend is flat or close to flat.  
 
-   - You will see messages suggesting that the calibration has been rejected or deleted.  You can ignore those messages.  
+   - You will see logs containing "Received backfill packet out of sequence", which you can ignore.  
 
    - The following image shows how two consecutive calibrations were used to bring the readings close enough to the correct values.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cal-rstrt.png)  
