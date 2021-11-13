@@ -1,4 +1,4 @@
-Your readings will start after the warm up and will be significantly higher than the correct values.  If you are using a version of xDrip older than August 4, 2021, disable Settings -> Less common settings -> Advanced Calibration -> Double Calibrations.  
+Your readings will start after the warm up and will be significantly higher than the correct values.    
    - If you make a calibration to correct the large error in one shot, you may get a confused calibration error, which stops readings and may never come back.  To avoid that, you should limit the correction to 20% of the reading, and delay the second calibration to 25 minutes after the first.  Two calibrations should bring the readings close enough.  If you insist to perform a third, delay it by 45 minutes from the second.   
 
    - If you are using a version of xDrip older than August 4, 2021, to calibrate, use the initial calibration option from the top left menu.  Otherwise, use the Add calibration option.  After a restart, either option will appear after you get your third reading.  
