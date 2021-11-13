@@ -4,7 +4,7 @@ But, if you like to have your previous readings on your new phone also, this is 
 Be very careful. xDrip cannot _import_ a database.  It has a restore database function.  What it does is to replace the existing database with the one being restored.  
 Effectively, xDrip deletes the entire existing database and then replaces it with the new database.  
 
-Let's say you have bought a new phone.  The best course of action is to restore the database into the new phone before setting it up as a collector.  Otherwise, if you start collection on the new phone, restoring the database from the old phone after will overwrite every collection the new phone has made.  The following list shows the recommended order.  
+The best course of action is to restore the database into the phone before setting it up as a collector.  Otherwise, if you start collection on the phone, restoring a database after will overwrite every collection.  The following list shows the recommended order.  
 
 1. [Export](https://github.com/Navid200/xDrip/wiki/Backup-Database) the database from the old phone.  
 2. Install the same [version](https://github.com/Navid200/xDrip/wiki/xDrip-Version) of xDrip as you have on the old phone on the new phone for the transfer.  
