@@ -5,4 +5,4 @@ There are apps that don't allow undoing an update.  If you update them and you a
 Uninstalling xDrip should be a last resort.  
 So, please don't uninstall unless you absolutely need to.  If you do, create a [backup of the database](https://github.com/Navid200/xDrip/wiki/Backup-Database) before uninstall.  
 
-Right after reinstall, restore the database.  Don't set up your collector after reinstall.  If you do, restoring database after will overwrite all the new readings.  
+Right after reinstall, restore the database.  Don't set up your collector before restoring the database.  If you do, restoring database after will overwrite all the new readings.  
