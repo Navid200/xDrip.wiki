@@ -6,11 +6,11 @@ Effectively, xDrip deletes the entire existing database and then replaces it wit
 
 The best course of action is to restore the database into the phone before setting it up as a collector.  Otherwise, if you start collection on the phone, restoring a database after will overwrite every collection.  The following list shows the recommended order.  
 
-1. [Export](https://github.com/Navid200/xDrip/wiki/Backup-Database) the database from the old phone.  
-2. Install the same [version](https://github.com/Navid200/xDrip/wiki/xDrip-Version) of xDrip as you have on the old phone on the new phone for the transfer.  
-3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
+1. [Export](https://github.com/Navid200/xDrip/wiki/Backup-Database) the database from the old phone, or from your current phone before an uninstall.  
+2. Install xDrip on the new phone, or on your current phone after an uninstall.  
+3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.  For install on the same phone, you don't need to move the file.   
 4. Create an xdrip folder on the new phone, if it doesn't exist, and place the database file in it.    
-5. Restore the database on the new phone only if you have not already started collection on the new phone.  
-This will bring the readings history and your alerts from the old phone into the new phone.  
-6. Set up the new phone as your new collector.  You should disable collection on the old phone first.  
-7. If you want to bring in more settings from the old phone, you need to transfer the settings file from the old phone to the new phone and load it.  
+5. Restore the database only if you have not already started collection, or if you are willing to lose the new readings.  
+This will restore the readings history and your alerts.  
+6. Set up the phone as your new collector.  You should disable collection on the old phone first.  
+7. If you want to bring in more settings from the previous installation, you need to load the settings file.  
