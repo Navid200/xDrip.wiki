@@ -14,6 +14,7 @@ The instructions and guides here are provided to help you use xDrip.
 [Where can I download xDrip?](https://github.com/Navid200/xDrip/wiki/Download-xDrip)  
 [xDrip Version](https://github.com/Navid200/xDrip/wiki/xDrip-Version)  
 [Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
+[Backup database](https://github.com/Navid200/xDrip/wiki/Backup-Database)  
 [Transfer to new phone](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 [Multiple instances](https://github.com/Navid200/xDrip/wiki/Variants)  
@@ -25,7 +26,6 @@ The instructions and guides here are provided to help you use xDrip.
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [What is noise?](https://github.com/Navid200/xDrip/wiki/Noise)  
-[Backup database](https://github.com/Navid200/xDrip/wiki/Backup-Database)  
 
 **Alerts**  
 [Why is the alarm so loud?](https://github.com/Navid200/xDrip/wiki/Ascending-Volume-Profile)  
