@@ -17,3 +17,4 @@
 | [2021.10.13](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.10.13) | Don't ask to enable oop if libreoop2 is found |  
 | [2021.10.17](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.10.17) | Libre 2 all house and oop2 improvements |  
 | [2021.11.06](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.06) | Can upload Dex transmitter battery level to Nightscout |  
+| [2021.11.16](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.16) | Readings marked as bad in the data table appear in a distinct color |  
