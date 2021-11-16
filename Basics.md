@@ -28,6 +28,13 @@ Generally, this is at Android settings -> Apps -> xDrip+ -> Advanced -> Battery.
 However, depending on device and Android version, you may need to look elsewhere or disable more than one item. It's best to search online for how to disable battery optimization on your device.  
 <br/>
 
+### Bluetooth Battery Optimization
+Disable Bluetooth battery optimization in Android.  
+Generally, to access this setting, you should go to Android Settings -> Apps & notifications.  
+Tap on "See all apps" if needed to see a list.  Tap on the "Show system apps" from the 3 dot menu.  
+Scroll down to Bluetooth and tap on Bluetooth -> Advanced -> Battery.  Disable battery optimization.  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/BT_Opt.png)  
+
 ### Location and Bluetooth
 In Android, you should have Location and Bluetooth active. If you put your phone in Airplane mode, you need to enable Bluetooth if you want xDrip to continue to work.
 
