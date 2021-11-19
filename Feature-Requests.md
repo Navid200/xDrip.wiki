@@ -10,7 +10,6 @@
 | [570](https://github.com/NightscoutFoundation/xDrip/issues/570) | Libre sensor expiry alert | 2018.09.08 |  
 | [616](https://github.com/NightscoutFoundation/xDrip/issues/616) | Eversense integration | 2018.10.08 |  
 | [650](https://github.com/NightscoutFoundation/xDrip/issues/650) | More than 24 hours on-screen coverage option | 2018.10.29 |  
-| [904](https://github.com/NightscoutFoundation/xDrip/issues/904) | t:slim integration | 2019.06.06 |  
 | [935](https://github.com/NightscoutFoundation/xDrip/issues/935) | Alert related to loop | 2019.06.27 |  
 | [972](https://github.com/NightscoutFoundation/xDrip/issues/972) | carelink support | 2019.08.05 |  
 | [1072](https://github.com/NightscoutFoundation/xDrip/issues/1072) | Omnipod support | 2019.10.28 |  
