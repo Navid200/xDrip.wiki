@@ -19,6 +19,7 @@
 | [1483](https://github.com/NightscoutFoundation/xDrip/issues/1483) | Include High and Low levels on the statistics page | 2020.10.22 |  
 | [1521](https://github.com/NightscoutFoundation/xDrip/issues/1521) | GlucoMen Day support | 2020.11.23 |  
 | [1597](https://github.com/NightscoutFoundation/xDrip/issues/1597) | Libre 2 raw data sink | 2021.01.08|  
+| [1643](https://github.com/NightscoutFoundation/xDrip/issues/1643) | Allow linking more than one Bluetooth meter at a time | 2021.02.15 |  
 | [1658](https://github.com/NightscoutFoundation/xDrip/issues/1658) | Don't delay ascending volume profile | 2021.02.25 |  
 | [1672](https://github.com/NightscoutFoundation/xDrip/issues/1672) | Don't enable Out of process libre algorithm | 2021.03.14 |  
 | [1740](https://github.com/NightscoutFoundation/xDrip/issues/1740) | Hide infrequently used settings | 2021.05.24 |  
