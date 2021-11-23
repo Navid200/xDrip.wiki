@@ -19,3 +19,4 @@
 | [2021.11.06](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.06) | Can upload Dex transmitter battery level to Nightscout |  
 | [2021.11.16](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.16) | Readings marked as bad in the data table appear in a distinct color |  
 | [2021.11.17](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.17) | Numberwall background image survives restarts |  
+| [2021.11.22](https://github.com/NightscoutFoundation/xDrip/releases/tag/2021.11.22) | libretrendutilfix |  
