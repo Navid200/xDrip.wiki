@@ -10,7 +10,7 @@ The best course of action is to restore the database into the new phone before s
 2. Install xDrip on the new phone.  
 3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
 4. Create an xdrip folder on the new phone, if it doesn't exist, and place the database file in it.    
-5. Restore the database only if you have not already started collection, or if you are willing to lose the new readings.  
+5. [Restore](https://github.com/Navid200/xDrip/wiki/Restore-Database) the database only if you have not already started collection, or if you are willing to lose the new readings.  
 This will restore the readings history and your alerts.  
 6. Set up the new phone as your new collector.  You should disable collection on the old phone first.  
 7. If you want to bring in more settings from the old phone, you need to load the settings file from the old phone as well.  
