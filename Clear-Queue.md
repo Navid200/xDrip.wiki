@@ -10,5 +10,5 @@ Long press (hold your finger on it instead of tapping on it) the microphone symb
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/treatment-menu.png)  
 <br/>
 
-Enter the phrase on the next line into the form.  
+Enter the following phrase into the form.  
 clear transmitter queue
