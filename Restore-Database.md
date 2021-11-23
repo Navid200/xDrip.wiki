@@ -1,16 +1,12 @@
-A better repository for your readings is [Nightscout](https://github.com/Navid200/xDrip/wiki/Nightscout).  Because it is independent of your phone, which you may replace or lose.  You can use Nightscout to access previous readings and perform statistical analyses and use them for creating reports.  
-But, if you like to have your previous readings on your new phone also, this is about how you should do it.    
+To restore a database, you need to place it in the xdrip folder on the phone internal storage.  If the folder does not exist, you can create one.  
+The database filename is composed of the word export followed by year, month, day, hours, minutes, seconds as shown on the following line.  
+exportYYYYMMDD-HHMMSS.zip
 
 Be very careful. xDrip cannot _import_ a database.  It has a restore database function.  What it does is to replace the existing database with the one being restored.  
-Effectively, xDrip deletes the entire existing database and then replaces it with the new database.  
+Effectively, xDrip deletes the entire existing database and then replaces it with the new database. 
 
-The best course of action is to restore the database into the new phone before setting it up as a collector.  Otherwise, if you start collection on the new phone, restoring a database after will overwrite every collection.  The following list shows the recommended order.  
+To import the database, tap on Import / Export features -> Restore database.  
+Read the warning.  If it does not make you change your mind about restoring a database, tap on OK.  
+Tap on the file name to restore.  
 
-1. [Export](https://github.com/Navid200/xDrip/wiki/Backup-Database) the database from the old phone.  
-2. Install xDrip on the new phone.  
-3. Transfer the exported database to the new phone.  You can email it to yourself, or use a USB cable and a computer.   
-4. Create an xdrip folder on the new phone, if it doesn't exist, and place the database file in it.    
-5. Restore the database only if you have not already started collection, or if you are willing to lose the new readings.  
-This will restore the readings history and your alerts.  
-6. Set up the new phone as your new collector.  You should disable collection on the old phone first.  
-7. If you want to bring in more settings from the old phone, you need to load the settings file from the old phone as well.  
+If your phone has Android version 11 or 12, you may experience an [issue](https://github.com/Navid200/xDrip/wiki/Database-restore-failure).  
