@@ -15,6 +15,7 @@ The instructions and guides here are provided to help you use xDrip.
 [xDrip Version](https://github.com/Navid200/xDrip/wiki/xDrip-Version)  
 [Update xDrip](https://github.com/Navid200/xDrip/wiki/Updates)  
 [Backup database](https://github.com/Navid200/xDrip/wiki/Backup-Database)  
+[Restore database](https://github.com/Navid200/xDrip/wiki/Restore-Database)  
 [Transfer to new phone](https://github.com/Navid200/xDrip/wiki/New-Phone)  
 [Can I reinstall xDrip?](https://github.com/Navid200/xDrip/wiki/Reinstall)  
 [Multiple instances](https://github.com/Navid200/xDrip/wiki/Variants)  
