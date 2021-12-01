@@ -1,4 +1,6 @@
-See [Calibration](https://github.com/Navid200/xDrip/wiki/Calibration) for details about what calibration is and when and why you should calibrate.    
+See [Calibration](https://github.com/Navid200/xDrip/wiki/Calibration) for details about what calibration is and when and why you should calibrate.  
+
+You should use an xDrip release not older than the current stable release.  You can see how to update [here](https://github.com/Navid200/xDrip/wiki/Updates).  
 
 You should only calibrate when the trend is flat or at least, very close to flat.  
 
