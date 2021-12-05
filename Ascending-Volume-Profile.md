@@ -11,6 +11,7 @@ If your alarm wakes up or annoys others around you, this can solve the problem b
 
 | Preference | Vibrate on alert | Delay Ascending Volume | Sound | Vibration | Volume trend | 
 |------------|------------------|------------------------|-------|-----------|-------------|  
-| Vibrate - delayed sound | Enabled | Enabled | Delayed by 3 minutes | Starts at trigger | 0, 0, 0, 33%, 67% |  
-| Vibrate - not delayed sound | Enabled | Disabled | Starts at trigger | Starts at trigger | 30%, 30%, 30%, 33%, 67% |  
+| Vibrate & delayed sound | Enabled | Enabled | Delayed by 3 minutes | Starts at trigger | 0, 0, 0, 33%, 67% |  
+| Vibrate & sound | Enabled | Disabled | Starts at trigger | Starts at trigger | 30%, 30%, 30%, 33%, 67% |  
+| Delayed sound | Disabled | Enabled | Delayed by 3 minutes | None | 0, 0, 0, 33%, 67% |
  
