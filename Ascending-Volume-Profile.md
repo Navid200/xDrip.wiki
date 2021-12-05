@@ -15,3 +15,5 @@ If your alarm wakes up or annoys others around you, this can solve the problem b
 | Vibrate & sound | Enabled | Disabled | Starts at trigger | Starts at trigger | 30%, 30%, 30%, 33%, 67%, 100% * |  
 | Delayed sound | Disabled | Enabled | Delayed by 3 minutes | None | 0, 0, 0, 33%, 67%, 100% * |  
 | Sound | Disabled | Disabled | Starts at trigger | None | 30%, 30%, 30%, 33%, 67%, 100% * |   
+
+\* The volume reaches maximum (100%) on the next reading if the next reading does not trigger another alert or does not result in the current alert ending.  The sound and vibration end as soon as the alert is snoozed.  
