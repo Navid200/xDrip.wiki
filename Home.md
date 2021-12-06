@@ -41,6 +41,7 @@ The instructions and guides here are provided to help you use xDrip.
 [How to follow](https://github.com/Navid200/xDrip/wiki/Follower)  
 [xDrip Sync not working](https://github.com/Navid200/xDrip/wiki/xDrip-Sync-not-working)  
 [Follow more than 1 person](https://github.com/Navid200/xDrip/wiki/Variants)  
+[Dexcom Share not working](https://github.com/Navid200/xDrip/wiki/Dexcom-Share-delta-format-change)  
 
 [Why Nightscout?](https://github.com/Navid200/xDrip/wiki/Nightscout)  
 [Nightscout Settings](https://github.com/Navid200/xDrip/wiki/Nightscout-Settings)   
