@@ -23,6 +23,7 @@ The instructions and guides here are provided to help you use xDrip.
 
 [Do I need a phone plan?](https://github.com/Navid200/xDrip/wiki/Smartphone-Requirements)  
 [Where are the logs?](https://github.com/Navid200/xDrip/wiki/Logs)  
+[Screen saver](https://github.com/Navid200/xDrip/wiki/Lockscreen_No_xDrip)  
 [Asking for help](https://github.com/Navid200/xDrip/wiki/Asking-for-help)  
 [What is Calibration?](https://github.com/Navid200/xDrip/wiki/Calibration)  
 [When should I calibrate?](https://github.com/Navid200/xDrip/wiki/Calibration)  
