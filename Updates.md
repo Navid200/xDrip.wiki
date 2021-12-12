@@ -1,5 +1,9 @@
-To download the latest stable version, go [here](https://github.com/NightscoutFoundation/xDrip/), and go to "Latest".  
-![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/Releases.png)  
+To download xDrip, go [here](https://github.com/NightscoutFoundation/xDrip/).  
+![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/Releases.png) 
+
+To download the latest stable version, and go to "Latest".  
+To access the nightly builds (least tested but more recent), go to "Releases".  
+    
 
 Download the file with .apk at the end, under "Assets" and install over.  No need to uninstall first.  Installing over your existing xDrip will maintain the settings and readings history.  
 To confirm that the update succeeded, go to classic status page and check the first line.  
