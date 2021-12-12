@@ -2,7 +2,7 @@ To download xDrip, go [here](https://github.com/NightscoutFoundation/xDrip/).
   
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/Releases.png) 
 
-To download the latest stable version, and go to "Latest".  
+To download the latest stable version, go to "Latest".  
 To access the nightly builds (least tested but more recent), go to "Releases".  
     
 
