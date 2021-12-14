@@ -7,7 +7,7 @@ Your readings will start after the warm up and will be significantly higher than
 
    - You will see logs containing "Received backfill packet out of sequence", which you can ignore.  
 
-   - The following image shows how two consecutive calibrations were used to bring the readings close enough to the correct values.  
+   - The following image shows how two consecutive calibrations were used to bring the readings close enough to the correct values after a restart.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/cal-rstrt.png)  
 
    - You should check your blood glucose occasionally and make calibrations if needed.    
