@@ -60,6 +60,7 @@ If you have any questions, please post in [Discussions](https://github.com/Navid
 [Basics](https://github.com/Navid200/xDrip/wiki/Basics)  
 [G5 Settings](https://github.com/Navid200/xDrip/wiki/G5-Recommended-Settings)  
 [G6 Settings](https://github.com/Navid200/xDrip/wiki/G6-Recommended-Settings)  
+[Dexcom One](https://github.com/Navid200/xDrip/wiki/Dexcom-One)  
 [How to start G6](https://github.com/Navid200/xDrip/wiki/Starting-a-G6-Sensor-or-New-Transmitter)   
 [Is there proper connectivity?](https://github.com/Navid200/xDrip/wiki/Proper-Connectivity)  
 [Troubelshoot](https://github.com/Navid200/xDrip/wiki/Troubleshoot)  
