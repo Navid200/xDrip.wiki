@@ -1,6 +1,7 @@
 See [Calibration](https://github.com/Navid200/xDrip/wiki/Calibration) for details about what calibration is and when and why you should calibrate.  
 
 You should use an xDrip release not older than the current stable release.  You can see how to update [here](https://github.com/Navid200/xDrip/wiki/Updates).  
+To calibrate, tap on "Add Calibration" from the top left menu on the main screen.  After starting, or restarting, a sensor, you will have to wait to have at least 3 readings before this option appears.  
 
 You should only calibrate when the trend is flat or at least, very close to flat.  
 
