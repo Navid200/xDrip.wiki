@@ -1,3 +1,5 @@
+# The support page has moved.  Please update your bookmarks: https://navid200.github.io/xDrip/docs/Intermittent.html  
+
 xDrip needs to wake up and scan once every 5 minutes in order to maintain connectivity and provide consistent readings.  
 New versions of Android have features to extend the phone battery runtime.  This is done by minimizing background activity.  
 The phone manufacturers also include their methods for accomplishing the same.  
