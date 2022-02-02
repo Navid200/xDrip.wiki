@@ -2,6 +2,7 @@
 ## https://navid200.github.io/xDrip  
 ## G6 recommended settings: https://navid200.github.io/xDrip/docs/G6-Recommended-Settings.html.  
 
+The remaining content on this page is kept for archival purposes.
 
 These are the recommended G6 settings for the January 29, 2021 release of xDrip or later.  Click/tap on the links to see the details.  
 
