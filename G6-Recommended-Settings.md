@@ -1,6 +1,7 @@
-# The xDrip support has moved to https://navid200.github.io/xDrip.  
-# The specific G6 settings are at https://navid200.github.io/xDrip/docs/G6-Recommended-Settings.html.  
-Please update your bookmarks.  
+# The xDrip support page has moved.  Please update your bookmarks:
+## https://navid200.github.io/xDrip  
+## G6 recommended settings: https://navid200.github.io/xDrip/docs/G6-Recommended-Settings.html.  
+
 
 These are the recommended G6 settings for the January 29, 2021 release of xDrip or later.  Click/tap on the links to see the details.  
 
