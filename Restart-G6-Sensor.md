@@ -1,3 +1,6 @@
+This page, and every other page on this wiki, is not maintained any longer.  Please use the following instead:
+https://navid200.github.io/xDrip/docs/Restart-G6-sensor.html
+
 **This can be very dangerous.  Please read the entire page first.  You should not restart if you are not aware of the risks and consequences.  
 Your readings will be significantly high in error after warm-up after a restart.  If you ignore this and take insulin to lower your readings, you will cause hypoglycemia.  Similarly, if you have a closed loop system and do not open the loop, the loop will inject insulin and cause hypoglycemia.    
 Please read the entire page and follow the required calibration steps.**        
