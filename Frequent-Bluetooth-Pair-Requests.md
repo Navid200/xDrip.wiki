@@ -1,3 +1,8 @@
+**This is outdated.  The documentation is not here in the wiki any longer.  Please use this site now:
+https://navid200.github.io/xDrip/**  
+
+
+
 If the phone issues a pair request and you approve it and it pops up again in 5 minutes, and this keeps going on and on, you have an old version of xDrip.  
 You should update xDrip to the [November 27, 2020](https://github.com/NightscoutFoundation/xDrip/releases/tag/2020.11.27) release or anyone after that.  That will stop the frequent pair requests.   
 Use a web browser, like Chrome, to access.  Download the file with the apk suffix under "Assets".  
