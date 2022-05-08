@@ -1,3 +1,5 @@
+**This is outdated.  Please update your bookmark: https://navid200.github.io/xDrip/docs/ReleaseNotes.html**
+
 | Release | Notes |
 |---------|-------|
 | [2018.08.18](https://github.com/NightscoutFoundation/xDrip/releases/tag/2018.08.18) | Hard reset does not require engineering mode any longer |
