@@ -1,3 +1,5 @@
+**The [Support Page](https://navid200.github.io/xDrip/) has moved.  Please update your bookmarks: https://navid200.github.io/xDrip/docs/Clear-queue.html**
+
 If you have a command in the queue (G5/G6 status page) that should not be there now, you can clear the queue.  
 ![](https://github.com/Navid200/xDrip/blob/master/Documentation/images/tx-queue.png)  
 
