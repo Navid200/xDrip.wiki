@@ -1,4 +1,4 @@
-**This is outdated.  Please update your bookmark: https://navid200.github.io/xDrip/docs/ReleaseNotes.html**
+**This page is outdated.  Please update your bookmark: https://navid200.github.io/xDrip/docs/ReleaseNotes.html**
 
 | Release | Notes |
 |---------|-------|
