@@ -1,7 +1,7 @@
 # https://navid200.github.io/xDrip/
 
 
-## xDrip+ Support  
+## [xDrip+ Support](https://navid200.github.io/xDrip)  
 
 You need the advice of a competent medical professional (endocrinologist) to control your diabetes.  There is no medical advice here.  
 
