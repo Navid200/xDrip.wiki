@@ -1,0 +1,1 @@
+[https://navid200.github.io/xDrip/docs/Starting-G6.html](https://navid200.github.io/xDrip/docs/Starting-G6.html)  
